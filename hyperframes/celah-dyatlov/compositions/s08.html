@@ -1,0 +1,21 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    #s08-stage { position: absolute; inset: 0; overflow: hidden; }
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s08-stage" data-layout-ignore></div>
+  </div>
+  <script>
+    (function () {
+      const DEF = {"latar": {"langit": "malam", "jauh": "tidak", "tanah": "salju", "bulan": [780, 280, 110], "horizon": 1700}, "kamera": {"zoom": [1.1, 1], "y": [-60, 40]}, "objek": [{"aset": "gunung", "x": 180, "y": 1750, "s": 1, "opsi": {"lebar": 700, "tinggi": 900, "warna": "#dfe6f0", "salju": false}}, {"aset": "gunung", "x": 900, "y": 1750, "s": 1, "balik": true, "opsi": {"lebar": 700, "tinggi": 900, "warna": "#cfd8e6", "salju": false}}], "efek": [{"jenis": "salju", "n": 90}, {"jenis": "kabut", "y": [1400, 1700]}, {"jenis": "vhs", "tanggal": "05 MEI 1959"}], "teks": [{"jenis": "kicker", "isi": "MEI 1959", "t": 0.4}, {"jenis": "judul", "isi": "BERBULAN-BULAN|KEMUDIAN", "t": 1, "y": 450, "ukuran": 90, "sampai": 6.5}, {"jenis": "stempel", "isi": "TANPA LUKA LUAR", "t": 7.5, "y": 900, "ukuran": 80, "warna": "#ff6a5a"}], "vo": "Sebagian lagi ditemukan berbulan-bulan kemudian di jurang, dengan luka parah seperti tertabrak benda berat, tapi tanpa luka luar yang jelas."};
+      const DUR = 11.68;
+      const upd = ANIMAS.adegan(document.getElementById("s08-stage"), DEF, window.G_ANIMAS, DUR);
+      const p = { t: 0 };
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(p, { t: 0 }, { t: DUR, duration: DUR, ease: "none", onUpdate: () => upd(p.t) }, 0);
+      upd(0);
+      window.__timelines["s08"] = tl;
+    })();
+  </script>
+</template>

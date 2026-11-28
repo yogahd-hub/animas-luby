@@ -1,0 +1,21 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    #s11-stage { position: absolute; inset: 0; overflow: hidden; }
+  </style>
+  <div id="root" data-composition-id="s11" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s11-stage" data-layout-ignore></div>
+  </div>
+  <script>
+    (function () {
+      const DEF = {"latar": {"langit": "malam", "jauh": "gunung", "tanah": "salju", "bulan": [250, 280, 110], "awan": 3, "bintang": 60}, "hit": 3.6, "objek": [{"aset": "tenda", "x": 560, "y": 1420, "s": 1.1}, {"aset": "longsoran", "x": 0, "y": 900, "s": 1, "opsi": {"mulai": 2, "lama": 2.5}}], "tokoh": [{"id": "p0", "s": 0.8, "aksi": [[0, "lari"]], "ekspresi": [[0, "takut"]], "muncul": 3.8, "pindah": [[3.8, 600, 1480], [11, 980, 1560, "lin"]]}, {"id": "p1", "s": 0.8, "aksi": [[0, "lari"]], "ekspresi": [[0, "takut"]], "muncul": 4.0, "pindah": [[4.0, 640, 1500], [11, 1010, 1580, "lin"]]}, {"id": "p2", "s": 0.8, "aksi": [[0, "lari"]], "ekspresi": [[0, "takut"]], "muncul": 4.2, "pindah": [[4.2, 680, 1520], [11, 1040, 1600, "lin"]]}, {"id": "p3", "s": 0.8, "aksi": [[0, "lari"]], "ekspresi": [[0, "takut"]], "muncul": 4.4, "pindah": [[4.4, 720, 1540], [11, 1070, 1620, "lin"]]}], "efek": [{"jenis": "salju", "n": 140, "angin": 200}, {"jenis": "kilat", "t": 3.6}], "teks": [{"jenis": "kinetik", "isi": "2020", "t": 0.3, "y": 250, "ukuran": 70, "efek": "acak", "warna": "#ffb23a"}, {"jenis": "kinetik", "isi": "LONGSORAN|[SALJU]", "t": 0.8, "y": 470, "efek": "jatuh", "mode": "huruf"}], "vo": "Tahun 2020, penyelidikan ulang Rusia menyimpulkan penyebabnya longsoran salju kecil yang membuat mereka panik dan kabur dari tenda.", "hl": ["longsoran", "salju"]};
+      const DUR = 12.20;
+      const upd = ANIMAS.adegan(document.getElementById("s11-stage"), DEF, window.G_ANIMAS, DUR);
+      const p = { t: 0 };
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(p, { t: 0 }, { t: DUR, duration: DUR, ease: "none", onUpdate: () => upd(p.t) }, 0);
+      upd(0);
+      window.__timelines["s11"] = tl;
+    })();
+  </script>
+</template>

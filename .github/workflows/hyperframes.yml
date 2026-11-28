@@ -1,0 +1,49 @@
+name: hyperframes
+on:
+  push:
+    paths: ['hyperframes/**']
+  workflow_dispatch:
+    inputs:
+      proyek: {description: 'nama folder di hyperframes/ (kosong = yang berubah)', required: false}
+permissions:
+  contents: write
+env:
+  HYPERFRAMES_NO_TELEMETRY: '1'
+  HF: 'hyperframes@0.9.104'
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - name: Cari proyek yang berubah
+        id: p
+        run: |
+          if [ -n "${{ github.event.inputs.proyek }}" ]; then L="${{ github.event.inputs.proyek }}";
+          else L=$(git diff --name-only HEAD~1 HEAD -- hyperframes 2>/dev/null | cut -d/ -f2 | sort -u | tr '\n' ' '); fi
+          echo "list=$L" >> $GITHUB_OUTPUT; echo "Proyek: $L"
+      - uses: actions/setup-node@v4
+        if: steps.p.outputs.list != ''
+        with: {node-version: '22'}
+      - name: Pasang ffmpeg + Chrome
+        if: steps.p.outputs.list != ''
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
+          npx -y $HF browser ensure
+      - name: Render HyperFrames
+        if: steps.p.outputs.list != ''
+        run: |
+          for P in ${{ steps.p.outputs.list }}; do
+            [ -f hyperframes/$P/index.html ] || continue
+            (cd hyperframes/$P && npx -y $HF render --quality delivery -o ../../$P.mp4)
+            ffprobe -v error -show_entries format=duration:stream=width,height -of default=nw=1 $P.mp4
+          done
+      - name: Rilis
+        if: steps.p.outputs.list != ''
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          for P in ${{ steps.p.outputs.list }}; do
+            [ -s $P.mp4 ] || continue
+            gh release create "hf-$P-${{ github.run_number }}" $P.mp4 --title "$P (HyperFrames) #${{ github.run_number }}" --notes "Render HyperFrames otomatis dari animas-luby"
+          done

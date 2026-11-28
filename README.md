@@ -4,9 +4,15 @@ Perpustakaan aset animasi **kode (HTML/SVG)** untuk semua proyek video. Tiap vid
 
 Tanpa generate gambar/video AI, tanpa kredit. Semua gerak deterministik (fungsi dari waktu), jadi preview = hasil render.
 
-## Alur per video
+## Render dengan HyperFrames (utama)
+1. Tulis `projects/<slug>/storyboard.json` + VO.
+2. `python tools/hf_build.py projects/<slug>` → membuat proyek HyperFrames di `hyperframes/<slug>/` (satu komposisi per adegan + komposisi subtitle + audio VO).
+3. Push → Actions **hyperframes** merender (`npx hyperframes@0.9.104 render --quality delivery`) → Releases `hf-<slug>-<n>`. Telemetri HyperFrames dimatikan (`HYPERFRAMES_NO_TELEMETRY=1`).
+Proyek `hyperframes/<slug>/` juga bisa dibuka/diedit di HyperFrames Studio/desktop app. Cek tanpa render: `npx hyperframes@0.9.104 check --json`.
+
+## Alur per video (mesin lama, manual)
 1. Buat folder `projects/<slug>/` berisi `storyboard.json` + file VO (`vo.wav`, boleh beberapa file).
-2. Push → Actions `render` jalan otomatis → hasil di **Releases** `<slug>-<n>` (MP4, SRT, lembar cek, HTML).
+2. Jalankan Actions `render` manual (Run workflow) → hasil di **Releases** `<slug>-<n>` (MP4, SRT, lembar cek, HTML).
 3. Revisi: ubah storyboard saja, push lagi.
 
 Lokal: `python tools/build.py projects/<slug>` lalu `python tools/render.py projects/<slug>` (atau `--cek` untuk lembar kontak).

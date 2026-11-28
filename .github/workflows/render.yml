@@ -1,7 +1,5 @@
 name: render
 on:
-  push:
-    paths: ['projects/**']
   workflow_dispatch:
     inputs:
       proyek: {description: 'nama folder di projects/ (kosong = yang berubah)', required: false}

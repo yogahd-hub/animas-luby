@@ -1,0 +1,21 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    #s07-stage { position: absolute; inset: 0; overflow: hidden; }
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s07-stage" data-layout-ignore></div>
+  </div>
+  <script>
+    (function () {
+      const DEF = {"latar": {"langit": "malam", "jauh": "hutan", "tanah": "salju", "bulan": [200, 320, 120], "awan": 3, "bintang": 60}, "kamera": {"zoom": [1, 1.12], "fokus": [540, 1500]}, "objek": [{"aset": "pohon", "x": 540, "y": 1350, "s": 2, "opsi": {"jenis": "cemara", "salju": true}}, {"aset": "api_unggun", "x": 540, "y": 1640, "s": 0.9, "opsi": {"padam": 2}}, {"aset": "kelelawar", "x": 540, "y": 500, "opsi": {"n": 5}}], "efek": [{"jenis": "salju", "n": 40}, {"jenis": "vinyet"}], "teks": [{"jenis": "kinetik", "isi": "PAKAIAN [TIPIS]", "t": 1.5, "y": 480, "efek": "naik"}], "vo": "Beberapa jasad ditemukan hanya memakai pakaian tipis, di dekat bekas api unggun."};
+      const DUR = 9.26;
+      const upd = ANIMAS.adegan(document.getElementById("s07-stage"), DEF, window.G_ANIMAS, DUR);
+      const p = { t: 0 };
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(p, { t: 0 }, { t: DUR, duration: DUR, ease: "none", onUpdate: () => upd(p.t) }, 0);
+      upd(0);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>

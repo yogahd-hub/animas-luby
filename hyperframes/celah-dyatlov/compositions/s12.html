@@ -1,0 +1,21 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    #s12-stage { position: absolute; inset: 0; overflow: hidden; }
+  </style>
+  <div id="root" data-composition-id="s12" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s12-stage" data-layout-ignore></div>
+  </div>
+  <script>
+    (function () {
+      const DEF = {"latar": {"langit": "malam", "jauh": "gunung", "tanah": "salju", "bulan": [540, 560, 200], "awan": 3, "bintang": 60}, "kamera": {"zoom": [1, 1.1]}, "objek": [{"aset": "tenda", "x": 540, "y": 1500, "s": 1, "opsi": {"robek": true}}, {"aset": "hantu", "x": 540, "y": 1200, "s": 1.2, "gerak": [[0, 400, 1200], [10, 700, 1150]], "muncul": 1}, {"aset": "sosok", "x": 900, "y": 1560, "s": 0.45, "muncul": 6}], "efek": [{"jenis": "salju", "n": 60}, {"jenis": "kabut", "y": [1350, 1650]}, {"jenis": "vinyet"}], "teks": [{"jenis": "kinetik", "isi": "MENURUTMU?", "t": 2, "y": 420, "ukuran": 115, "efek": "pop", "warna": "#ffd27a"}, {"jenis": "label", "isi": "TULIS DI KOMENTAR", "t": 5, "y": 640}], "vo": "Tapi sebagian orang masih belum percaya. Menurutmu, apa yang sebenarnya terjadi malam itu? Tulis di kolom komentar.", "gsap": [{"el": "teks:1", "t": 5.6, "dur": 1.2, "ke": {"scale": 1.08}, "ease": "sine.inOut", "ulang": 5, "yoyo": true}]};
+      const DUR = 10.11;
+      const upd = ANIMAS.adegan(document.getElementById("s12-stage"), DEF, window.G_ANIMAS, DUR);
+      const p = { t: 0 };
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(p, { t: 0 }, { t: DUR, duration: DUR, ease: "none", onUpdate: () => upd(p.t) }, 0);
+      upd(0);
+      window.__timelines["s12"] = tl;
+    })();
+  </script>
+</template>

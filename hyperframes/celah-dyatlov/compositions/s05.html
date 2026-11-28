@@ -1,0 +1,21 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    #s05-stage { position: absolute; inset: 0; overflow: hidden; }
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s05-stage" data-layout-ignore></div>
+  </div>
+  <script>
+    (function () {
+      const DEF = {"latar": {"langit": "polos", "warna": "#2a3550", "jauh": "tidak", "tanah": "salju", "horizon": 1550}, "kamera": {"zoom": [1, 1.2], "fokus": [540, 1300]}, "hit": 0.9, "objek": [{"aset": "tenda", "x": 560, "y": 1560, "s": 2.6, "opsi": {"robek": true, "robekT": 0.6}}, {"aset": "tanda", "x": 780, "y": 1050, "s": 1, "muncul": 2.8, "opsi": {"isi": "?"}}], "efek": [{"jenis": "salju", "n": 80, "angin": 120}, {"jenis": "kilat", "t": 0.9}, {"jenis": "denyut_merah", "t": 1}], "teks": [{"jenis": "kinetik", "isi": "DIROBEK|[DARI DALAM!]", "t": 1.4, "y": 450, "ukuran": 130, "efek": "pop", "sorot": "#ff6a5a", "getar": 2.2}], "vo": "Tim pencari menemukan tenda itu robek. Anehnya, sobekannya dibuat dari dalam.", "hl": ["dalam."]};
+      const DUR = 6.13;
+      const upd = ANIMAS.adegan(document.getElementById("s05-stage"), DEF, window.G_ANIMAS, DUR);
+      const p = { t: 0 };
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(p, { t: 0 }, { t: DUR, duration: DUR, ease: "none", onUpdate: () => upd(p.t) }, 0);
+      upd(0);
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

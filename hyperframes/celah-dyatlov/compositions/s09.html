@@ -1,0 +1,21 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    #s09-stage { position: absolute; inset: 0; overflow: hidden; }
+  </style>
+  <div id="root" data-composition-id="s09" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s09-stage" data-layout-ignore></div>
+  </div>
+  <script>
+    (function () {
+      const DEF = {"latar": {"langit": "ruang", "dinding": "#2f3542", "malam": true, "tanah": "lantai", "horizon": 1450}, "objek": [{"aset": "meja", "x": 540, "y": 1650, "s": 1.6}, {"aset": "lampu_gantung", "x": 540, "y": 640, "s": 1}, {"aset": "radiasi", "x": 560, "y": 950, "s": 0.8, "muncul": 0.3}, {"aset": "perekam", "x": 760, "y": 1320, "s": 0.6}], "hit": 0.3, "efek": [{"jenis": "kilat", "t": 0.3, "warna": "#d8ff5a"}, {"jenis": "debu"}], "teks": [{"jenis": "kinetik", "isi": "JEJAK [RADIASI]", "t": 0.6, "y": 380, "efek": "acak", "sorot": "#d8ff5a"}], "vo": "Pakaian beberapa korban bahkan mengandung jejak radiasi.", "hl": ["radiasi."]};
+      const DUR = 2.58;
+      const upd = ANIMAS.adegan(document.getElementById("s09-stage"), DEF, window.G_ANIMAS, DUR);
+      const p = { t: 0 };
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(p, { t: 0 }, { t: DUR, duration: DUR, ease: "none", onUpdate: () => upd(p.t) }, 0);
+      upd(0);
+      window.__timelines["s09"] = tl;
+    })();
+  </script>
+</template>

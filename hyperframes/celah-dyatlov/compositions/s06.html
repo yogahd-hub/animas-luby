@@ -1,0 +1,21 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    #s06-stage { position: absolute; inset: 0; overflow: hidden; }
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s06-stage" data-layout-ignore></div>
+  </div>
+  <script>
+    (function () {
+      const DEF = {"latar": {"langit": "malam", "jauh": "hutan", "tanah": "salju", "bulan": [850, 280, 110], "awan": 3, "bintang": 60, "horizon": 900}, "kamera": {"y": [60, -40]}, "objek": [{"aset": "jejak", "x": 540, "y": 1880, "opsi": {"n": 16, "laju": 0.25}}, {"aset": "termometer", "x": 900, "y": 1500, "s": 0.9, "muncul": 4, "opsi": {"kf": [[4.5, 0.9], [7.5, 0.12]]}}], "efek": [{"jenis": "salju", "n": 60}, {"jenis": "bayangan_lewat", "t": 3, "y": 1500}], "teks": [{"jenis": "label", "isi": "TANPA SEPATU", "t": 2.5, "y": 560}, {"jenis": "hitung", "dari": 0, "ke": -30, "t": 5, "lama": 2.5, "y": 1250, "x": 820, "akhir": "°C", "ukuran": 110, "warna": "#9fd0ff"}], "vo": "Jejak kaki mengarah ke hutan. Banyak yang tanpa sepatu, di suhu sekitar minus 30 derajat."};
+      const DUR = 9.92;
+      const upd = ANIMAS.adegan(document.getElementById("s06-stage"), DEF, window.G_ANIMAS, DUR);
+      const p = { t: 0 };
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(p, { t: 0 }, { t: DUR, duration: DUR, ease: "none", onUpdate: () => upd(p.t) }, 0);
+      upd(0);
+      window.__timelines["s06"] = tl;
+    })();
+  </script>
+</template>

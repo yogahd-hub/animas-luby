@@ -1,0 +1,21 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    #s02-stage { position: absolute; inset: 0; overflow: hidden; }
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s02-stage" data-layout-ignore></div>
+  </div>
+  <script>
+    (function () {
+      const DEF = {"latar": {"langit": "malam", "jauh": "hutan", "tanah": "salju", "bulan": [820, 300, 110], "awan": 3, "bintang": 60}, "kamera": {"x": [-60, 60]}, "tokoh": [{"id": "p0", "x": -150, "y": 1560, "s": 0.95, "aksi": [[0, "jalan"]], "ekspresi": [[0, "senang"]], "pindah": [[0, -210, 1560], [12, -90, 1560, "lin"]]}, {"id": "p1", "x": -30, "y": 1590, "s": 0.95, "aksi": [[0, "jalan"]], "ekspresi": [[0, "senang"]], "pindah": [[0, -90, 1590], [12, 30, 1590, "lin"]]}, {"id": "p2", "x": 90, "y": 1560, "s": 0.95, "aksi": [[0, "jalan"]], "ekspresi": [[0, "senang"]], "pindah": [[0, 30, 1560], [12, 150, 1560, "lin"]]}, {"id": "p3", "x": 210, "y": 1590, "s": 0.95, "aksi": [[0, "jalan"]], "ekspresi": [[0, "senang"]], "pindah": [[0, 150, 1590], [12, 270, 1590, "lin"]]}, {"id": "p4", "x": 330, "y": 1560, "s": 0.95, "aksi": [[0, "jalan"]], "ekspresi": [[0, "senang"]], "pindah": [[0, 270, 1560], [12, 390, 1560, "lin"]]}, {"id": "p5", "x": 450, "y": 1590, "s": 0.95, "aksi": [[0, "jalan"]], "ekspresi": [[0, "senang"]], "pindah": [[0, 390, 1590], [12, 510, 1590, "lin"]]}, {"id": "p6", "x": 570, "y": 1560, "s": 0.95, "aksi": [[0, "jalan"]], "ekspresi": [[0, "senang"]], "pindah": [[0, 510, 1560], [12, 630, 1560, "lin"]]}, {"id": "p7", "x": 690, "y": 1590, "s": 0.95, "aksi": [[0, "jalan"]], "ekspresi": [[0, "senang"]], "pindah": [[0, 630, 1590], [12, 750, 1590, "lin"]]}, {"id": "p8", "x": 810, "y": 1560, "s": 0.95, "aksi": [[0, "jalan"]], "ekspresi": [[0, "senang"]], "pindah": [[0, 750, 1560], [12, 870, 1560, "lin"]]}], "objek": [{"aset": "papan", "x": 900, "y": 1500, "s": 0.9, "muncul": 6.5, "opsi": {"teks": "KHOLAT SYAKHL", "teks2": "\"Gunung Mati\"", "ukuran": 36}}], "efek": [{"jenis": "salju", "n": 40}], "teks": [{"jenis": "label", "isi": "IGOR DYATLOV", "t": 1, "y": 420}], "vo": "Mereka mahasiswa berpengalaman, dipimpin Igor Dyatlov, mendaki menuju gunung yang oleh suku Mansi disebut Kholat Syakhl: Gunung Mati.", "gsap": [{"el": "teks:0", "t": 1, "dur": 0.8, "dari": {"y": -80, "opacity": 0}, "ease": "elastic.out(1,0.4)"}]};
+      const DUR = 13.30;
+      const upd = ANIMAS.adegan(document.getElementById("s02-stage"), DEF, window.G_ANIMAS, DUR);
+      const p = { t: 0 };
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(p, { t: 0 }, { t: DUR, duration: DUR, ease: "none", onUpdate: () => upd(p.t) }, 0);
+      upd(0);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

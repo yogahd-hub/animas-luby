@@ -1,0 +1,21 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    #s01-stage { position: absolute; inset: 0; overflow: hidden; }
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s01-stage" data-layout-ignore></div>
+  </div>
+  <script>
+    (function () {
+      const DEF = {"latar": {"langit": "malam", "jauh": "gunung", "tanah": "salju", "bulan": [300, 330, 150], "awan": 3, "bintang": 60}, "kamera": {"zoom": [1.12, 1]}, "efek": [{"jenis": "salju", "n": 80}, {"jenis": "kabut", "y": [1150, 1500]}, {"jenis": "vinyet"}, {"jenis": "butir"}], "objek": [{"aset": "hantu", "x": 820, "y": 1300, "s": 1, "muncul": 4, "gerak": [[4, 820, 1300], [9, 760, 1250]]}, {"aset": "gagak", "x": -100, "y": 700, "s": 0.9, "gerak": [[0, -100, 700], [6, 1250, 520]]}], "teks": [{"jenis": "kinetik", "isi": "URAL UTARA · 1959", "t": 0.3, "y": 250, "ukuran": 56, "efek": "acak", "warna": "#ffb23a"}, {"jenis": "kinetik", "isi": "CELAH|[DYATLOV]", "t": 1.1, "y": 520, "ukuran": 160, "efek": "jatuh", "mode": "huruf", "sorot": "#cfe6ff"}], "vo": "Februari 1959, sembilan pendaki ditemukan tewas di pegunungan Ural, Rusia. Dan sampai sekarang, kematian mereka masih jadi perdebatan.", "fadeIn": 0, "hl": ["1959,"]};
+      const DUR = 10.09;
+      const upd = ANIMAS.adegan(document.getElementById("s01-stage"), DEF, window.G_ANIMAS, DUR);
+      const p = { t: 0 };
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(p, { t: 0 }, { t: DUR, duration: DUR, ease: "none", onUpdate: () => upd(p.t) }, 0);
+      upd(0);
+      window.__timelines["s01"] = tl;
+    })();
+  </script>
+</template>

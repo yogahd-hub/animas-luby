@@ -1,0 +1,21 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    #s03-stage { position: absolute; inset: 0; overflow: hidden; }
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s03-stage" data-layout-ignore></div>
+  </div>
+  <script>
+    (function () {
+      const DEF = {"latar": {"langit": "malam", "jauh": "hutan", "tanah": "salju", "bulan": [200, 300, 110], "awan": 3, "bintang": 60}, "tokoh": [{"id": "p0", "x": 110, "y": 1560, "s": 0.85, "aksi": [[0, "diam"], [3.5, "lambai"]], "ekspresi": [[0, "senang"], [3.5, "sedih"]]}, {"id": "p1", "x": 205, "y": 1585, "s": 0.85, "aksi": [[0, "diam"], [3.5, "lambai"]], "ekspresi": [[0, "senang"], [3.5, "sedih"]]}, {"id": "p2", "x": 300, "y": 1560, "s": 0.85, "aksi": [[0, "diam"], [3.5, "lambai"]], "ekspresi": [[0, "senang"], [3.5, "sedih"]]}, {"id": "p3", "x": 395, "y": 1585, "s": 0.85, "aksi": [[0, "diam"], [3.5, "lambai"]], "ekspresi": [[0, "senang"], [3.5, "sedih"]]}, {"id": "p4", "x": 490, "y": 1560, "s": 0.85, "aksi": [[0, "diam"], [3.5, "lambai"]], "ekspresi": [[0, "senang"], [3.5, "sedih"]]}, {"id": "p5", "x": 585, "y": 1585, "s": 0.85, "aksi": [[0, "diam"], [3.5, "lambai"]], "ekspresi": [[0, "senang"], [3.5, "sedih"]]}, {"id": "p6", "x": 680, "y": 1560, "s": 0.85, "aksi": [[0, "diam"], [3.5, "lambai"]], "ekspresi": [[0, "senang"], [3.5, "sedih"]]}, {"id": "p7", "x": 775, "y": 1585, "s": 0.85, "aksi": [[0, "diam"], [3.5, "lambai"]], "ekspresi": [[0, "senang"], [3.5, "sedih"]]}, {"id": "yudin", "x": 980, "y": 1600, "s": 0.9, "aksi": [[0, "diam"], [3, "jalan"]], "pindah": [[3, 980, 1600], [8, 1300, 1640, "lin"]], "ekspresi": [[0, "sedih"]]}], "teks": [{"jenis": "hitung", "dari": 0, "ke": 10, "t": 0.3, "lama": 1, "y": 560, "akhir": " PENDAKI", "ukuran": 120, "warna": "#fff"}, {"jenis": "label", "isi": "YURI YUDIN · SATU-SATUNYA SELAMAT", "t": 3.5, "y": 760, "ukuran": 40}], "vo": "Awalnya mereka bersepuluh. Satu orang, Yuri Yudin, jatuh sakit dan pulang lebih dulu. Dia satu-satunya yang selamat."};
+      const DUR = 8.87;
+      const upd = ANIMAS.adegan(document.getElementById("s03-stage"), DEF, window.G_ANIMAS, DUR);
+      const p = { t: 0 };
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(p, { t: 0 }, { t: DUR, duration: DUR, ease: "none", onUpdate: () => upd(p.t) }, 0);
+      upd(0);
+      window.__timelines["s03"] = tl;
+    })();
+  </script>
+</template>

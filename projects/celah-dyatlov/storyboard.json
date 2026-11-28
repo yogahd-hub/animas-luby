@@ -252,6 +252,7 @@
     }
    ],
    "vo": "Februari 1959, sembilan pendaki ditemukan tewas di pegunungan Ural, Rusia. Dan sampai sekarang, kematian mereka masih jadi perdebatan.",
+   "fadeIn": 0,
    "hl": [
     "1959,"
    ]
@@ -1747,7 +1748,7 @@
      "isi": "MENURUTMU?",
      "t": 2,
      "y": 420,
-     "ukuran": 140,
+     "ukuran": 115,
      "efek": "pop",
      "warna": "#ffd27a"
     },
