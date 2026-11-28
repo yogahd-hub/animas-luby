@@ -1,0 +1,48 @@
+name: render
+on:
+  push:
+    paths: ['projects/**']
+  workflow_dispatch:
+    inputs:
+      proyek: {description: 'nama folder di projects/ (kosong = yang berubah)', required: false}
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - name: Cari proyek yang berubah
+        id: p
+        run: |
+          if [ -n "${{ github.event.inputs.proyek }}" ]; then L="${{ github.event.inputs.proyek }}";
+          else L=$(git diff --name-only HEAD~1 HEAD -- projects | cut -d/ -f2 | sort -u | grep -v '^katalog$' | tr '\n' ' '); fi
+          echo "list=$L" >> $GITHUB_OUTPUT; echo "Proyek: $L"
+      - uses: actions/setup-python@v5
+        if: steps.p.outputs.list != ''
+        with: {python-version: '3.12'}
+      - name: Pasang alat
+        if: steps.p.outputs.list != ''
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji fonts-dejavu
+          pip install -q playwright pillow && python -m playwright install --with-deps chromium
+      - name: Build + render
+        if: steps.p.outputs.list != ''
+        run: |
+          for P in ${{ steps.p.outputs.list }}; do
+            [ -f projects/$P/storyboard.json ] || continue
+            python tools/build.py projects/$P
+            python tools/render.py projects/$P --fps 30
+            python tools/render.py projects/$P --cek
+          done
+      - name: Rilis
+        if: steps.p.outputs.list != ''
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          for P in ${{ steps.p.outputs.list }}; do
+            [ -f projects/$P/out/$P.mp4 ] || continue
+            gh release create "$P-${{ github.run_number }}" projects/$P/out/$P.mp4 projects/$P/out/$P.srt projects/$P/out/cek.jpg projects/$P/out/$P.html \
+              --title "$P #${{ github.run_number }}" --notes "Render otomatis animas-luby"
+          done

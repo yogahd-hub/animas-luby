@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{JUDUL}}</title>
+<style>
+html,body{margin:0;height:100%;background:#111;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden}
+*{box-sizing:border-box}
+#view{position:absolute;inset:0 0 56px 0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#stage{flex:none;position:relative;overflow:hidden;background:#000;transform-origin:center}
+.scene{position:absolute;inset:0;overflow:hidden;display:none}
+#cap{position:absolute;left:90px;right:90px;text-align:center;font-weight:800;line-height:1.25;color:#fff;background:rgba(12,16,32,.78);border-radius:18px;padding:14px 24px;display:none;z-index:50}
+#cap b{color:#ffd23f}
+#bar{position:absolute;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;gap:12px;padding:0 14px;background:#1b1b1b;font-size:14px}
+#bar button{font:inherit;font-weight:700;color:#111;background:#ffd23f;border:0;border-radius:999px;padding:8px 18px;cursor:pointer}
+#sl{flex:1}#tm{min-width:84px;text-align:right;color:#bbb}
+body.render #bar{display:none}body.render #view{inset:0;display:block}body.render #stage{position:absolute;left:0;top:0;transform:none}
+</style>
+</head>
+<body>
+<div id="view"><div id="stage"><div id="cap"></div></div></div>
+<div id="bar"><button id="pl">Putar</button><input id="sl" type="range" min="0" max="1000" value="0"><span id="tm">0:00</span></div>
+<audio id="vo" {{AUDIO}}></audio>
+<script>
+const CFG=/*CFG*/{W:1080,H:1920,FPS:30,capY:1460,capSize:54};
+const T=/*T*/[];const CAPTIONS=/*CAPTIONS*/[];
+</script>
+<script>/*LIB*/</script>
+<script>
+const SCENES=[];
+function S(no,o){const t=T.find(x=>x.no==no)||{start:0,dur:3};const last=T.length&&t.no===T[T.length-1].no;SCENES.push(Object.assign({fadeIn:.3,fadeOut:.35},o,{no,start:t.start,dur:t.dur+(last?0:.3)}))}
+/*SCENES*/
+(function(){
+const RENDER=/[?&]render/.test(location.search);if(RENDER)document.body.classList.add('render');
+const stage=document.getElementById('stage'),cap=document.getElementById('cap'),A=document.getElementById('vo');
+stage.style.width=CFG.W+'px';stage.style.height=CFG.H+'px';cap.style.top=CFG.capY+'px';cap.style.fontSize=CFG.capSize+'px';
+LIB.init(stage);
+let TOTAL=0;for(const s of SCENES){s.root=document.createElement('div');s.root.className='scene';stage.insertBefore(s.root,cap);s.ready=false;TOTAL=Math.max(TOTAL,s.start+s.dur)}
+function seek(t){t=Math.max(0,Math.min(TOTAL,t));
+ for(const s of SCENES){const l=t-s.start,on=l>=0&&(l<s.dur||(t>=TOTAL&&s.start+s.dur>=TOTAL));s.root.style.display=on?'block':'none';if(!on)continue;
+  if(!s.ready){s.setup&&s.setup(s.root);s.ready=true}
+  s.root.style.opacity=Math.min(s.fadeIn?Math.min(1,l/s.fadeIn):1,s.fadeOut?Math.min(1,(s.dur-l)/s.fadeOut):1);
+  s.update&&s.update(Math.min(l,s.dur),s.root,Math.min(1,l/s.dur))}
+ const c=CAPTIONS.find(c=>t>=c.a&&t<c.b);if(c){cap.innerHTML=c.html||c.text.replace(/</g,'&lt;');cap.style.display='block'}else cap.style.display='none';
+ cur=t;if(!RENDER){sl.value=TOTAL?t/TOTAL*1000:0;tm.textContent=f(t)+' / '+f(TOTAL)}}
+const f=x=>Math.floor(x/60)+':'+String(Math.floor(x%60)).padStart(2,'0');
+const sl=document.getElementById('sl'),tm=document.getElementById('tm'),pl=document.getElementById('pl');
+let cur=0,playing=false,t0=0,b0=0;
+function fit(){if(RENDER)return;const v=document.getElementById('view');stage.style.transform='scale('+Math.min(v.clientWidth/CFG.W,v.clientHeight/CFG.H)+')'}
+window.__seek=seek;window.__meta={W:CFG.W,H:CFG.H,FPS:CFG.FPS,duration:TOTAL,scenes:SCENES.map(s=>[s.no,s.start,s.dur])};
+seek(0);window.__ready=true;
+if(!RENDER){const hasA=A&&A.getAttribute('src');
+ const play=()=>{if(cur>=TOTAL)seek(0);playing=true;b0=cur;t0=performance.now();pl.textContent='Jeda';if(hasA){A.currentTime=cur;A.play()}};
+ const pause=()=>{playing=false;pl.textContent='Putar';if(hasA)A.pause()};
+ pl.onclick=()=>playing?pause():play();sl.oninput=()=>{const t=sl.value/1000*TOTAL;seek(t);if(playing){b0=t;t0=performance.now();if(hasA)A.currentTime=t}};
+ (function loop(n){if(playing){const t=hasA?A.currentTime:b0+(n-t0)/1000;if(t>=TOTAL){seek(TOTAL);pause()}else seek(t)}requestAnimationFrame(loop)})(performance.now());
+ addEventListener('resize',fit);fit()}
+})();
+</script>
+</body>
+</html>

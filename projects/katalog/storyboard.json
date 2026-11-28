@@ -1,0 +1,2101 @@
+{
+ "judul": "Katalog animas-luby",
+ "tema": "malam",
+ "tokoh": {
+  "t0": {
+   "tipe": "anak",
+   "rambut": "jabrik",
+   "warnaBaju": "#f6c533",
+   "motif": "#ff8a3a"
+  },
+  "t1": {
+   "tipe": "dewasa",
+   "rambut": "hijab",
+   "baju": "gamis",
+   "warnaBaju": "#e98fb8",
+   "kulit": 2
+  },
+  "t2": {
+   "tipe": "lansia",
+   "rambut": "botak",
+   "baju": "kemeja",
+   "warnaBaju": "#fff",
+   "aksesori": [
+    "kacamata",
+    "kumis"
+   ],
+   "topi": "peci"
+  },
+  "t3": {
+   "tipe": "chibi",
+   "rambut": "kuncir",
+   "warnaRambut": 3,
+   "baju": "rok",
+   "warnaBaju": "#8a5cc7",
+   "kulit": 0
+  },
+  "t4": {
+   "tipe": "dewasa",
+   "rambut": "pendek",
+   "baju": "jaket",
+   "warnaBaju": "#c2452d",
+   "topi": "ushanka",
+   "warnaTopi": "#6b4a2e",
+   "aksesori": [
+    "ransel",
+    "syal",
+    "senter"
+   ],
+   "kulit": 3
+  },
+  "t5": {
+   "tipe": "besar",
+   "rambut": "keriting",
+   "warnaRambut": 1,
+   "warnaBaju": "#4fae5a",
+   "kulit": 4,
+   "aksesori": [
+    "jenggot",
+    "lentera"
+   ],
+   "topi": "koboi",
+   "warnaTopi": "#8a5a2a"
+  },
+  "t6": {
+   "tipe": "dewasa",
+   "rambut": "panjang",
+   "warnaRambut": 4,
+   "baju": "kemeja",
+   "warnaBaju": "#2f7fd1",
+   "kulit": 0
+  },
+  "t7": {
+   "tipe": "anak",
+   "rambut": "poni",
+   "warnaRambut": 1,
+   "baju": "kaos",
+   "warnaBaju": "#ff6b9a",
+   "topi": "topi",
+   "warnaTopi": "#2f7fd1",
+   "kulit": 2
+  }
+ },
+ "adegan": [
+  {
+   "latar": {
+    "langit": "polos",
+    "warna": "#3a4a6a",
+    "jauh": "tidak",
+    "tanah": "#2c3a55",
+    "horizon": 1900
+   },
+   "objek": [
+    {
+     "aset": "tenda",
+     "x": 270,
+     "y": 700,
+     "s": 0.7,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "pohon",
+     "x": 810,
+     "y": 700,
+     "s": 0.6,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "gunung",
+     "x": 270,
+     "y": 1180,
+     "s": 0.45,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "batu",
+     "x": 810,
+     "y": 1180,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "rumah",
+     "x": 270,
+     "y": 1660,
+     "s": 0.6,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "kastil",
+     "x": 810,
+     "y": 1660,
+     "s": 0.5,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "tenda",
+     "x": 270,
+     "y": 770,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "pohon",
+     "x": 810,
+     "y": 770,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "gunung",
+     "x": 270,
+     "y": 1250,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "batu",
+     "x": 810,
+     "y": 1250,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "rumah",
+     "x": 270,
+     "y": 1730,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "kastil",
+     "x": 810,
+     "y": 1730,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "PROPERTI 1",
+     "t": 0,
+     "y": 200
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "latar": {
+    "langit": "polos",
+    "warna": "#3a4a6a",
+    "jauh": "tidak",
+    "tanah": "#2c3a55",
+    "horizon": 1900
+   },
+   "objek": [
+    {
+     "aset": "api_unggun",
+     "x": 270,
+     "y": 700,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "lentera",
+     "x": 810,
+     "y": 700,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "papan",
+     "x": 270,
+     "y": 1180,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "awan",
+     "x": 810,
+     "y": 1180,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "bulan",
+     "x": 270,
+     "y": 1660,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "matahari",
+     "x": 810,
+     "y": 1660,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "api_unggun",
+     "x": 270,
+     "y": 770,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "lentera",
+     "x": 810,
+     "y": 770,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "papan",
+     "x": 270,
+     "y": 1250,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "awan",
+     "x": 810,
+     "y": 1250,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "bulan",
+     "x": 270,
+     "y": 1730,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "matahari",
+     "x": 810,
+     "y": 1730,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "PROPERTI 2",
+     "t": 0,
+     "y": 200
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "latar": {
+    "langit": "polos",
+    "warna": "#3a4a6a",
+    "jauh": "tidak",
+    "tanah": "#2c3a55",
+    "horizon": 1900
+   },
+   "objek": [
+    {
+     "aset": "meja",
+     "x": 270,
+     "y": 700,
+     "s": 0.7,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "lampu_meja",
+     "x": 810,
+     "y": 700,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "buku",
+     "x": 270,
+     "y": 1180,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "hp",
+     "x": 810,
+     "y": 1180,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "kaca_pembesar",
+     "x": 270,
+     "y": 1660,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "radiasi",
+     "x": 810,
+     "y": 1660,
+     "s": 0.5,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "meja",
+     "x": 270,
+     "y": 770,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "lampu_meja",
+     "x": 810,
+     "y": 770,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "buku",
+     "x": 270,
+     "y": 1250,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "hp",
+     "x": 810,
+     "y": 1250,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "kaca_pembesar",
+     "x": 270,
+     "y": 1730,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "radiasi",
+     "x": 810,
+     "y": 1730,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "PROPERTI 3",
+     "t": 0,
+     "y": 200
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "latar": {
+    "langit": "polos",
+    "warna": "#3a4a6a",
+    "jauh": "tidak",
+    "tanah": "#2c3a55",
+    "horizon": 1900
+   },
+   "objek": [
+    {
+     "aset": "papan_bukti",
+     "x": 270,
+     "y": 700,
+     "s": 0.45,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "ufo",
+     "x": 810,
+     "y": 700,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "hantu",
+     "x": 270,
+     "y": 1180,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "kucing",
+     "x": 810,
+     "y": 1180,
+     "s": 1,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "burung",
+     "x": 270,
+     "y": 1660,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "mobil",
+     "x": 810,
+     "y": 1660,
+     "s": 0.7,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "papan_bukti",
+     "x": 270,
+     "y": 770,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "ufo",
+     "x": 810,
+     "y": 770,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "hantu",
+     "x": 270,
+     "y": 1250,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "kucing",
+     "x": 810,
+     "y": 1250,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "burung",
+     "x": 270,
+     "y": 1730,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "mobil",
+     "x": 810,
+     "y": 1730,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "PROPERTI 4",
+     "t": 0,
+     "y": 200
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "latar": {
+    "langit": "polos",
+    "warna": "#3a4a6a",
+    "jauh": "tidak",
+    "tanah": "#2c3a55",
+    "horizon": 1900
+   },
+   "objek": [
+    {
+     "aset": "lampu_jalan",
+     "x": 270,
+     "y": 700,
+     "s": 0.5,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "pagar",
+     "x": 810,
+     "y": 700,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "semak",
+     "x": 270,
+     "y": 1180,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "termometer",
+     "x": 810,
+     "y": 1180,
+     "s": 0.6,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "jam",
+     "x": 270,
+     "y": 1660,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "tanda",
+     "x": 810,
+     "y": 1660,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "lampu_jalan",
+     "x": 270,
+     "y": 770,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "pagar",
+     "x": 810,
+     "y": 770,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "semak",
+     "x": 270,
+     "y": 1250,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "termometer",
+     "x": 810,
+     "y": 1250,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "jam",
+     "x": 270,
+     "y": 1730,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "tanda",
+     "x": 810,
+     "y": 1730,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "PROPERTI 5",
+     "t": 0,
+     "y": 200
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "latar": {
+    "langit": "polos",
+    "warna": "#3a4a6a",
+    "jauh": "tidak",
+    "tanah": "#2c3a55",
+    "horizon": 1900
+   },
+   "objek": [
+    {
+     "aset": "panah",
+     "x": 270,
+     "y": 700,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "gelas",
+     "x": 810,
+     "y": 700,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "koin",
+     "x": 270,
+     "y": 1180,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "hati",
+     "x": 810,
+     "y": 1180,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "bintang",
+     "x": 270,
+     "y": 1660,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "petir_ikon",
+     "x": 810,
+     "y": 1660,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "panah",
+     "x": 270,
+     "y": 770,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "gelas",
+     "x": 810,
+     "y": 770,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "koin",
+     "x": 270,
+     "y": 1250,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "hati",
+     "x": 810,
+     "y": 1250,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "bintang",
+     "x": 270,
+     "y": 1730,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "petir_ikon",
+     "x": 810,
+     "y": 1730,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "PROPERTI 6",
+     "t": 0,
+     "y": 200
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "latar": {
+    "langit": "polos",
+    "warna": "#3a4a6a",
+    "jauh": "tidak",
+    "tanah": "#2c3a55",
+    "horizon": 1900
+   },
+   "objek": [
+    {
+     "aset": "bawang",
+     "x": 270,
+     "y": 700,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "jalan_setapak",
+     "x": 810,
+     "y": 700,
+     "s": 0.3,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "salju_tumpuk",
+     "x": 270,
+     "y": 1180,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "jejak",
+     "x": 810,
+     "y": 1180,
+     "s": 0.8,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    },
+    {
+     "aset": "longsoran",
+     "x": 270,
+     "y": 1660,
+     "s": 0.25,
+     "opsi": {
+      "nyala": true,
+      "malam": true,
+      "teks": "PAPAN",
+      "sinar": true,
+      "jalan": true,
+      "buka": true,
+      "robek": true
+     }
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "bawang",
+     "x": 270,
+     "y": 770,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "jalan_setapak",
+     "x": 810,
+     "y": 770,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "salju_tumpuk",
+     "x": 270,
+     "y": 1250,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "jejak",
+     "x": 810,
+     "y": 1250,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "longsoran",
+     "x": 270,
+     "y": 1730,
+     "ukuran": 30,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "PROPERTI 7",
+     "t": 0,
+     "y": 200
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "tema": "siang",
+   "latar": {
+    "langit": "siang",
+    "jauh": "bukit",
+    "tanah": "rumput",
+    "horizon": 1100,
+    "matahari": [
+     880,
+     250
+    ]
+   },
+   "tokoh": [
+    {
+     "id": "t0",
+     "x": 270,
+     "y": 900,
+     "s": 1.25,
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ]
+     ]
+    },
+    {
+     "id": "t1",
+     "x": 810,
+     "y": 900,
+     "s": 1.25,
+     "aksi": [
+      [
+       0,
+       "jalan"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ]
+     ]
+    },
+    {
+     "id": "t2",
+     "x": 270,
+     "y": 1600,
+     "s": 1.25,
+     "aksi": [
+      [
+       0,
+       "lari"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "takut"
+      ]
+     ]
+    },
+    {
+     "id": "t3",
+     "x": 810,
+     "y": 1600,
+     "s": 1.25,
+     "aksi": [
+      [
+       0,
+       "lambai"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ]
+     ]
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "diam",
+     "x": 270,
+     "y": 980,
+     "ukuran": 34,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "jalan",
+     "x": 810,
+     "y": 980,
+     "ukuran": 34,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "lari",
+     "x": 270,
+     "y": 1680,
+     "ukuran": 34,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "lambai",
+     "x": 810,
+     "y": 1680,
+     "ukuran": 34,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "AKSI TOKOH",
+     "t": 0,
+     "y": 200,
+     "warna": "#fff"
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "tema": "siang",
+   "latar": {
+    "langit": "siang",
+    "jauh": "bukit",
+    "tanah": "rumput",
+    "horizon": 1100,
+    "matahari": [
+     880,
+     250
+    ]
+   },
+   "tokoh": [
+    {
+     "id": "t4",
+     "x": 270,
+     "y": 900,
+     "s": 1.25,
+     "aksi": [
+      [
+       0,
+       "tunjuk"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "netral"
+      ]
+     ]
+    },
+    {
+     "id": "t5",
+     "x": 810,
+     "y": 900,
+     "s": 1.25,
+     "aksi": [
+      [
+       0,
+       "kaget"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "kaget"
+      ]
+     ]
+    },
+    {
+     "id": "t6",
+     "x": 270,
+     "y": 1600,
+     "s": 1.25,
+     "aksi": [
+      [
+       0,
+       "takut"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "takut"
+      ]
+     ]
+    },
+    {
+     "id": "t7",
+     "x": 810,
+     "y": 1600,
+     "s": 1.25,
+     "aksi": [
+      [
+       0,
+       "bicara"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ]
+     ]
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "tunjuk",
+     "x": 270,
+     "y": 980,
+     "ukuran": 34,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "kaget",
+     "x": 810,
+     "y": 980,
+     "ukuran": 34,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "takut",
+     "x": 270,
+     "y": 1680,
+     "ukuran": 34,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "bicara",
+     "x": 810,
+     "y": 1680,
+     "ukuran": 34,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "AKSI TOKOH",
+     "t": 0,
+     "y": 200,
+     "warna": "#fff"
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "tema": "siang",
+   "latar": {
+    "langit": "siang",
+    "jauh": "bukit",
+    "tanah": "rumput",
+    "horizon": 1100,
+    "matahari": [
+     880,
+     250
+    ]
+   },
+   "tokoh": [
+    {
+     "id": "t0",
+     "x": 270,
+     "y": 900,
+     "s": 1.25,
+     "aksi": [
+      [
+       0,
+       "lompat"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "tertawa"
+      ]
+     ]
+    },
+    {
+     "id": "t1",
+     "x": 810,
+     "y": 900,
+     "s": 1.25,
+     "aksi": [
+      [
+       0,
+       "sorak"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "tertawa"
+      ]
+     ]
+    },
+    {
+     "id": "t2",
+     "x": 270,
+     "y": 1600,
+     "s": 1.25,
+     "aksi": [
+      [
+       0,
+       "pikir"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "bingung"
+      ]
+     ]
+    },
+    {
+     "id": "t3",
+     "x": 810,
+     "y": 1600,
+     "s": 1.25,
+     "aksi": [
+      [
+       0,
+       "sedih"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "sedih"
+      ]
+     ]
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "lompat",
+     "x": 270,
+     "y": 980,
+     "ukuran": 34,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "sorak",
+     "x": 810,
+     "y": 980,
+     "ukuran": 34,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "pikir",
+     "x": 270,
+     "y": 1680,
+     "ukuran": 34,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "sedih",
+     "x": 810,
+     "y": 1680,
+     "ukuran": 34,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "AKSI TOKOH",
+     "t": 0,
+     "y": 200,
+     "warna": "#fff"
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "tema": "siang",
+   "latar": {
+    "langit": "siang",
+    "jauh": "bukit",
+    "tanah": "rumput",
+    "horizon": 1100,
+    "matahari": [
+     880,
+     250
+    ]
+   },
+   "tokoh": [
+    {
+     "id": "t4",
+     "x": 270,
+     "y": 900,
+     "s": 1.25,
+     "aksi": [
+      [
+       0,
+       "marah"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "marah"
+      ]
+     ]
+    },
+    {
+     "id": "t5",
+     "x": 810,
+     "y": 900,
+     "s": 1.25,
+     "aksi": [
+      [
+       0,
+       "senter"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "takut"
+      ]
+     ]
+    },
+    {
+     "id": "t6",
+     "x": 270,
+     "y": 1600,
+     "s": 1.25,
+     "aksi": [
+      [
+       0,
+       "angguk"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ]
+     ]
+    },
+    {
+     "id": "t7",
+     "x": 810,
+     "y": 1600,
+     "s": 1.25,
+     "aksi": [
+      [
+       0,
+       "geleng"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "netral"
+      ]
+     ]
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "marah",
+     "x": 270,
+     "y": 980,
+     "ukuran": 34,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "senter",
+     "x": 810,
+     "y": 980,
+     "ukuran": 34,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "angguk",
+     "x": 270,
+     "y": 1680,
+     "ukuran": 34,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "geleng",
+     "x": 810,
+     "y": 1680,
+     "ukuran": 34,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "AKSI TOKOH",
+     "t": 0,
+     "y": 200,
+     "warna": "#fff"
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "tema": "malam",
+   "latar": {
+    "langit": "auto",
+    "jauh": "gunung",
+    "tanah": "salju"
+   },
+   "efek": [
+    {
+     "jenis": "salju"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "EFEK · TEMA",
+     "t": 0,
+     "y": 200
+    },
+    {
+     "jenis": "judul",
+     "isi": "salju|malam",
+     "t": 0,
+     "y": 420,
+     "ukuran": 100
+    }
+   ],
+   "vo": "x x x x x x x x "
+  },
+  {
+   "tema": "horor",
+   "latar": {
+    "langit": "auto",
+    "jauh": "kota",
+    "tanah": "aspal"
+   },
+   "efek": [
+    {
+     "jenis": "hujan"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "EFEK · TEMA",
+     "t": 0,
+     "y": 200
+    },
+    {
+     "jenis": "judul",
+     "isi": "hujan|horor",
+     "t": 0,
+     "y": 420,
+     "ukuran": 100
+    }
+   ],
+   "vo": "x x x x x x x x "
+  },
+  {
+   "tema": "malam",
+   "latar": {
+    "langit": "auto",
+    "jauh": "hutan",
+    "tanah": "rumput"
+   },
+   "efek": [
+    {
+     "jenis": "kabut"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "EFEK · TEMA",
+     "t": 0,
+     "y": 200
+    },
+    {
+     "jenis": "judul",
+     "isi": "kabut|malam",
+     "t": 0,
+     "y": 420,
+     "ukuran": 100
+    }
+   ],
+   "vo": "x x x x x x x x "
+  },
+  {
+   "tema": "senja",
+   "latar": {
+    "langit": "auto",
+    "jauh": "laut",
+    "tanah": "pasir"
+   },
+   "efek": [
+    {
+     "jenis": "bara"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "EFEK · TEMA",
+     "t": 0,
+     "y": 200
+    },
+    {
+     "jenis": "judul",
+     "isi": "bara|senja",
+     "t": 0,
+     "y": 420,
+     "ukuran": 100
+    }
+   ],
+   "vo": "x x x x x x x x "
+  },
+  {
+   "tema": "ceria",
+   "latar": {
+    "langit": "auto",
+    "jauh": "bukit",
+    "tanah": "rumput"
+   },
+   "efek": [
+    {
+     "jenis": "kilau"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "EFEK · TEMA",
+     "t": 0,
+     "y": 200
+    },
+    {
+     "jenis": "judul",
+     "isi": "kilau|ceria",
+     "t": 0,
+     "y": 420,
+     "ukuran": 100
+    }
+   ],
+   "vo": "x x x x x x x x "
+  },
+  {
+   "tema": "ceria",
+   "latar": {
+    "langit": "auto",
+    "jauh": "gunung",
+    "tanah": "salju"
+   },
+   "efek": [
+    {
+     "jenis": "konfeti"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "EFEK · TEMA",
+     "t": 0,
+     "y": 200
+    },
+    {
+     "jenis": "judul",
+     "isi": "konfeti|ceria",
+     "t": 0,
+     "y": 420,
+     "ukuran": 100
+    }
+   ],
+   "vo": "x x x x x x x x "
+  },
+  {
+   "tema": "retro",
+   "latar": {
+    "langit": "auto",
+    "jauh": "kota",
+    "tanah": "aspal"
+   },
+   "efek": [
+    {
+     "jenis": "daun"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "EFEK · TEMA",
+     "t": 0,
+     "y": 200
+    },
+    {
+     "jenis": "judul",
+     "isi": "daun|retro",
+     "t": 0,
+     "y": 420,
+     "ukuran": 100
+    }
+   ],
+   "vo": "x x x x x x x x "
+  },
+  {
+   "tema": "pastel",
+   "latar": {
+    "langit": "auto",
+    "jauh": "hutan",
+    "tanah": "rumput"
+   },
+   "efek": [
+    {
+     "jenis": "gelembung"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "EFEK · TEMA",
+     "t": 0,
+     "y": 200
+    },
+    {
+     "jenis": "judul",
+     "isi": "gelembung|pastel",
+     "t": 0,
+     "y": 420,
+     "ukuran": 100
+    }
+   ],
+   "vo": "x x x x x x x x "
+  },
+  {
+   "tema": "neon",
+   "latar": {
+    "langit": "auto",
+    "jauh": "laut",
+    "tanah": "pasir"
+   },
+   "efek": [
+    {
+     "jenis": "garis_cepat"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "EFEK · TEMA",
+     "t": 0,
+     "y": 200
+    },
+    {
+     "jenis": "judul",
+     "isi": "garis_cepat|neon",
+     "t": 0,
+     "y": 420,
+     "ukuran": 100
+    }
+   ],
+   "vo": "x x x x x x x x "
+  },
+  {
+   "tema": "horor",
+   "latar": {
+    "langit": "auto",
+    "jauh": "bukit",
+    "tanah": "rumput"
+   },
+   "efek": [
+    {
+     "jenis": "petir",
+     "t": [
+      1,
+      3
+     ]
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "EFEK · TEMA",
+     "t": 0,
+     "y": 200
+    },
+    {
+     "jenis": "judul",
+     "isi": "petir|horor",
+     "t": 0,
+     "y": 420,
+     "ukuran": 100
+    }
+   ],
+   "vo": "x x x x x x x x "
+  },
+  {
+   "tema": "sepia",
+   "latar": {
+    "langit": "auto",
+    "jauh": "gunung",
+    "tanah": "salju"
+   },
+   "efek": [
+    {
+     "jenis": "debu"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "EFEK · TEMA",
+     "t": 0,
+     "y": 200
+    },
+    {
+     "jenis": "judul",
+     "isi": "debu|sepia",
+     "t": 0,
+     "y": 420,
+     "ukuran": 100
+    }
+   ],
+   "vo": "x x x x x x x x "
+  },
+  {
+   "tema": "neon",
+   "latar": {
+    "langit": "auto",
+    "jauh": "kota",
+    "tanah": "aspal"
+   },
+   "efek": [
+    {
+     "jenis": "glitch",
+     "t": [
+      1,
+      2.5
+     ]
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "EFEK · TEMA",
+     "t": 0,
+     "y": 200
+    },
+    {
+     "jenis": "judul",
+     "isi": "glitch|neon",
+     "t": 0,
+     "y": 420,
+     "ukuran": 100
+    }
+   ],
+   "vo": "x x x x x x x x "
+  },
+  {
+   "tema": "ceria",
+   "latar": {
+    "langit": "siang",
+    "jauh": "kota",
+    "tanah": "aspal"
+   },
+   "efek": [
+    {
+     "jenis": "konfeti",
+     "t": 0
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "TEKS",
+     "t": 0,
+     "y": 200
+    },
+    {
+     "jenis": "judul",
+     "isi": "JUDUL POP",
+     "t": 0.2,
+     "y": 400
+    },
+    {
+     "jenis": "label",
+     "isi": "LABEL",
+     "t": 0.4,
+     "y": 560
+    },
+    {
+     "jenis": "stempel",
+     "isi": "STEMPEL",
+     "t": 0.6,
+     "y": 800
+    },
+    {
+     "jenis": "hitung",
+     "dari": 0,
+     "ke": 1959,
+     "t": 0.2,
+     "y": 1050
+    },
+    {
+     "jenis": "ketik",
+     "isi": "teks diketik...",
+     "t": 0,
+     "y": 1200
+    },
+    {
+     "jenis": "balon",
+     "isi": "Balon kata!|dua baris",
+     "t": 0.5,
+     "y": 1500
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  }
+ ],
+ "caption": false
+}

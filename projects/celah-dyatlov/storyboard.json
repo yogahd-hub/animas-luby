@@ -1,0 +1,1636 @@
+{
+ "judul": "Insiden Celah Dyatlov",
+ "rasio": "9:16",
+ "tema": "malam",
+ "gaya": {
+  "ol": 6
+ },
+ "audio": [
+  "vo.wav"
+ ],
+ "tokoh": {
+  "p0": {
+   "tipe": "dewasa",
+   "rambut": "pendek",
+   "warnaRambut": 0,
+   "kulit": 0,
+   "baju": "jaket",
+   "warnaBaju": "#c2452d",
+   "topi": "kupluk",
+   "warnaTopi": "#8a5cc7",
+   "aksesori": [
+    "ransel"
+   ],
+   "warnaSyal": "#d8432f"
+  },
+  "p1": {
+   "tipe": "dewasa",
+   "rambut": "poni",
+   "warnaRambut": 1,
+   "kulit": 1,
+   "baju": "jaket",
+   "warnaBaju": "#2aa6a0",
+   "topi": "ushanka",
+   "warnaTopi": "#4fae5a",
+   "aksesori": [
+    "ransel",
+    "syal"
+   ],
+   "warnaSyal": "#2f7fd1"
+  },
+  "p2": {
+   "tipe": "dewasa",
+   "rambut": "pendek",
+   "warnaRambut": 3,
+   "kulit": 2,
+   "baju": "jaket",
+   "warnaBaju": "#e6c24a",
+   "topi": "kupluk",
+   "warnaTopi": "#d8432f",
+   "aksesori": [
+    "ransel"
+   ],
+   "warnaSyal": "#f08a24"
+  },
+  "p3": {
+   "tipe": "dewasa",
+   "rambut": "panjang",
+   "warnaRambut": 0,
+   "kulit": 0,
+   "baju": "jaket",
+   "warnaBaju": "#8a5cc7",
+   "topi": "kupluk",
+   "warnaTopi": "#2f7fd1",
+   "aksesori": [
+    "ransel",
+    "syal"
+   ],
+   "warnaSyal": "#5c8a9a"
+  },
+  "p4": {
+   "tipe": "dewasa",
+   "rambut": "keriting",
+   "warnaRambut": 1,
+   "kulit": 1,
+   "baju": "jaket",
+   "warnaBaju": "#4fae5a",
+   "topi": "ushanka",
+   "warnaTopi": "#f08a24",
+   "aksesori": [
+    "ransel"
+   ],
+   "warnaSyal": "#c2452d"
+  },
+  "p5": {
+   "tipe": "dewasa",
+   "rambut": "pendek",
+   "warnaRambut": 2,
+   "kulit": 2,
+   "baju": "jaket",
+   "warnaBaju": "#d8432f",
+   "topi": "kupluk",
+   "warnaTopi": "#5c8a9a",
+   "aksesori": [
+    "ransel",
+    "syal"
+   ],
+   "warnaSyal": "#2aa6a0"
+  },
+  "p6": {
+   "tipe": "dewasa",
+   "rambut": "jabrik",
+   "warnaRambut": 0,
+   "kulit": 0,
+   "baju": "jaket",
+   "warnaBaju": "#2f7fd1",
+   "topi": "ushanka",
+   "warnaTopi": "#c2452d",
+   "aksesori": [
+    "ransel"
+   ],
+   "warnaSyal": "#e6c24a"
+  },
+  "p7": {
+   "tipe": "dewasa",
+   "rambut": "kuncir",
+   "warnaRambut": 3,
+   "kulit": 1,
+   "baju": "jaket",
+   "warnaBaju": "#f08a24",
+   "topi": "kupluk",
+   "warnaTopi": "#2aa6a0",
+   "aksesori": [
+    "ransel",
+    "syal"
+   ],
+   "warnaSyal": "#8a5cc7"
+  },
+  "p8": {
+   "tipe": "dewasa",
+   "rambut": "pendek",
+   "warnaRambut": 1,
+   "kulit": 2,
+   "baju": "jaket",
+   "warnaBaju": "#5c8a9a",
+   "topi": "kupluk",
+   "warnaTopi": "#e6c24a",
+   "aksesori": [
+    "ransel"
+   ],
+   "warnaSyal": "#4fae5a"
+  },
+  "yudin": {
+   "tipe": "dewasa",
+   "rambut": "pendek",
+   "baju": "jaket",
+   "warnaBaju": "#8a8f9c",
+   "topi": "ushanka",
+   "warnaTopi": "#5a4a3a",
+   "aksesori": [
+    "ransel",
+    "syal"
+   ]
+  }
+ },
+ "adegan": [
+  {
+   "latar": {
+    "langit": "malam",
+    "jauh": "gunung",
+    "tanah": "salju",
+    "bulan": [
+     300,
+     330,
+     150
+    ],
+    "awan": 3,
+    "bintang": 60
+   },
+   "kamera": {
+    "zoom": [
+     1.12,
+     1
+    ]
+   },
+   "efek": [
+    {
+     "jenis": "salju",
+     "n": 80
+    },
+    {
+     "jenis": "kabut",
+     "y": [
+      1150,
+      1500
+     ]
+    },
+    {
+     "jenis": "vinyet"
+    }
+   ],
+   "objek": [
+    {
+     "aset": "hantu",
+     "x": 820,
+     "y": 1300,
+     "s": 1,
+     "muncul": 4,
+     "gerak": [
+      [
+       4,
+       820,
+       1300
+      ],
+      [
+       9,
+       760,
+       1250
+      ]
+     ]
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "URAL UTARA · 1959",
+     "t": 0.4
+    },
+    {
+     "jenis": "judul",
+     "isi": "CELAH|DYATLOV",
+     "t": 1.2,
+     "y": 480,
+     "ukuran": 150,
+     "warna": [
+      "#fff",
+      "#cfe6ff"
+     ]
+    }
+   ],
+   "vo": "Februari 1959, sembilan pendaki ditemukan tewas di pegunungan Ural, Rusia. Dan sampai sekarang, kematian mereka masih jadi perdebatan.",
+   "hl": [
+    "1959,"
+   ]
+  },
+  {
+   "latar": {
+    "langit": "malam",
+    "jauh": "hutan",
+    "tanah": "salju",
+    "bulan": [
+     820,
+     300,
+     110
+    ],
+    "awan": 3,
+    "bintang": 60
+   },
+   "kamera": {
+    "x": [
+     -60,
+     60
+    ]
+   },
+   "tokoh": [
+    {
+     "id": "p0",
+     "x": -150,
+     "y": 1560,
+     "s": 0.95,
+     "aksi": [
+      [
+       0,
+       "jalan"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ]
+     ],
+     "pindah": [
+      [
+       0,
+       -210,
+       1560
+      ],
+      [
+       12,
+       -90,
+       1560,
+       "lin"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "x": -30,
+     "y": 1590,
+     "s": 0.95,
+     "aksi": [
+      [
+       0,
+       "jalan"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ]
+     ],
+     "pindah": [
+      [
+       0,
+       -90,
+       1590
+      ],
+      [
+       12,
+       30,
+       1590,
+       "lin"
+      ]
+     ]
+    },
+    {
+     "id": "p2",
+     "x": 90,
+     "y": 1560,
+     "s": 0.95,
+     "aksi": [
+      [
+       0,
+       "jalan"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ]
+     ],
+     "pindah": [
+      [
+       0,
+       30,
+       1560
+      ],
+      [
+       12,
+       150,
+       1560,
+       "lin"
+      ]
+     ]
+    },
+    {
+     "id": "p3",
+     "x": 210,
+     "y": 1590,
+     "s": 0.95,
+     "aksi": [
+      [
+       0,
+       "jalan"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ]
+     ],
+     "pindah": [
+      [
+       0,
+       150,
+       1590
+      ],
+      [
+       12,
+       270,
+       1590,
+       "lin"
+      ]
+     ]
+    },
+    {
+     "id": "p4",
+     "x": 330,
+     "y": 1560,
+     "s": 0.95,
+     "aksi": [
+      [
+       0,
+       "jalan"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ]
+     ],
+     "pindah": [
+      [
+       0,
+       270,
+       1560
+      ],
+      [
+       12,
+       390,
+       1560,
+       "lin"
+      ]
+     ]
+    },
+    {
+     "id": "p5",
+     "x": 450,
+     "y": 1590,
+     "s": 0.95,
+     "aksi": [
+      [
+       0,
+       "jalan"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ]
+     ],
+     "pindah": [
+      [
+       0,
+       390,
+       1590
+      ],
+      [
+       12,
+       510,
+       1590,
+       "lin"
+      ]
+     ]
+    },
+    {
+     "id": "p6",
+     "x": 570,
+     "y": 1560,
+     "s": 0.95,
+     "aksi": [
+      [
+       0,
+       "jalan"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ]
+     ],
+     "pindah": [
+      [
+       0,
+       510,
+       1560
+      ],
+      [
+       12,
+       630,
+       1560,
+       "lin"
+      ]
+     ]
+    },
+    {
+     "id": "p7",
+     "x": 690,
+     "y": 1590,
+     "s": 0.95,
+     "aksi": [
+      [
+       0,
+       "jalan"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ]
+     ],
+     "pindah": [
+      [
+       0,
+       630,
+       1590
+      ],
+      [
+       12,
+       750,
+       1590,
+       "lin"
+      ]
+     ]
+    },
+    {
+     "id": "p8",
+     "x": 810,
+     "y": 1560,
+     "s": 0.95,
+     "aksi": [
+      [
+       0,
+       "jalan"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ]
+     ],
+     "pindah": [
+      [
+       0,
+       750,
+       1560
+      ],
+      [
+       12,
+       870,
+       1560,
+       "lin"
+      ]
+     ]
+    }
+   ],
+   "objek": [
+    {
+     "aset": "papan",
+     "x": 900,
+     "y": 1500,
+     "s": 0.9,
+     "muncul": 6.5,
+     "opsi": {
+      "teks": "KHOLAT SYAKHL",
+      "teks2": "\"Gunung Mati\"",
+      "ukuran": 36
+     }
+    }
+   ],
+   "efek": [
+    {
+     "jenis": "salju",
+     "n": 40
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "IGOR DYATLOV",
+     "t": 1,
+     "y": 420
+    }
+   ],
+   "vo": "Mereka mahasiswa berpengalaman, dipimpin Igor Dyatlov, mendaki menuju gunung yang oleh suku Mansi disebut Kholat Syakhl: Gunung Mati."
+  },
+  {
+   "latar": {
+    "langit": "malam",
+    "jauh": "hutan",
+    "tanah": "salju",
+    "bulan": [
+     200,
+     300,
+     110
+    ],
+    "awan": 3,
+    "bintang": 60
+   },
+   "tokoh": [
+    {
+     "id": "p0",
+     "x": 110,
+     "y": 1560,
+     "s": 0.85,
+     "aksi": [
+      [
+       0,
+       "diam"
+      ],
+      [
+       3.5,
+       "lambai"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ],
+      [
+       3.5,
+       "sedih"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "x": 205,
+     "y": 1585,
+     "s": 0.85,
+     "aksi": [
+      [
+       0,
+       "diam"
+      ],
+      [
+       3.5,
+       "lambai"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ],
+      [
+       3.5,
+       "sedih"
+      ]
+     ]
+    },
+    {
+     "id": "p2",
+     "x": 300,
+     "y": 1560,
+     "s": 0.85,
+     "aksi": [
+      [
+       0,
+       "diam"
+      ],
+      [
+       3.5,
+       "lambai"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ],
+      [
+       3.5,
+       "sedih"
+      ]
+     ]
+    },
+    {
+     "id": "p3",
+     "x": 395,
+     "y": 1585,
+     "s": 0.85,
+     "aksi": [
+      [
+       0,
+       "diam"
+      ],
+      [
+       3.5,
+       "lambai"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ],
+      [
+       3.5,
+       "sedih"
+      ]
+     ]
+    },
+    {
+     "id": "p4",
+     "x": 490,
+     "y": 1560,
+     "s": 0.85,
+     "aksi": [
+      [
+       0,
+       "diam"
+      ],
+      [
+       3.5,
+       "lambai"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ],
+      [
+       3.5,
+       "sedih"
+      ]
+     ]
+    },
+    {
+     "id": "p5",
+     "x": 585,
+     "y": 1585,
+     "s": 0.85,
+     "aksi": [
+      [
+       0,
+       "diam"
+      ],
+      [
+       3.5,
+       "lambai"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ],
+      [
+       3.5,
+       "sedih"
+      ]
+     ]
+    },
+    {
+     "id": "p6",
+     "x": 680,
+     "y": 1560,
+     "s": 0.85,
+     "aksi": [
+      [
+       0,
+       "diam"
+      ],
+      [
+       3.5,
+       "lambai"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ],
+      [
+       3.5,
+       "sedih"
+      ]
+     ]
+    },
+    {
+     "id": "p7",
+     "x": 775,
+     "y": 1585,
+     "s": 0.85,
+     "aksi": [
+      [
+       0,
+       "diam"
+      ],
+      [
+       3.5,
+       "lambai"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "senang"
+      ],
+      [
+       3.5,
+       "sedih"
+      ]
+     ]
+    },
+    {
+     "id": "yudin",
+     "x": 980,
+     "y": 1600,
+     "s": 0.9,
+     "aksi": [
+      [
+       0,
+       "diam"
+      ],
+      [
+       3,
+       "jalan"
+      ]
+     ],
+     "pindah": [
+      [
+       3,
+       980,
+       1600
+      ],
+      [
+       8,
+       1300,
+       1640,
+       "lin"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "sedih"
+      ]
+     ]
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "hitung",
+     "dari": 0,
+     "ke": 10,
+     "t": 0.3,
+     "lama": 1,
+     "y": 560,
+     "akhir": " PENDAKI",
+     "ukuran": 120,
+     "warna": "#fff"
+    },
+    {
+     "jenis": "label",
+     "isi": "YURI YUDIN · SATU-SATUNYA SELAMAT",
+     "t": 3.5,
+     "y": 760,
+     "ukuran": 40
+    }
+   ],
+   "vo": "Awalnya mereka bersepuluh. Satu orang, Yuri Yudin, jatuh sakit dan pulang lebih dulu. Dia satu-satunya yang selamat."
+  },
+  {
+   "latar": {
+    "langit": "malam",
+    "jauh": "gunung",
+    "tanah": "salju",
+    "bulan": [
+     780,
+     300,
+     140
+    ],
+    "awan": 4,
+    "bintang": 60
+   },
+   "kamera": {
+    "zoom": [
+     1,
+     1.15
+    ],
+    "fokus": [
+     540,
+     1400
+    ]
+   },
+   "objek": [
+    {
+     "aset": "tenda",
+     "x": 540,
+     "y": 1420,
+     "s": 1.3,
+     "opsi": {
+      "nyala": true
+     }
+    }
+   ],
+   "efek": [
+    {
+     "jenis": "salju",
+     "n": 150,
+     "angin": 160
+    },
+    {
+     "jenis": "kabut",
+     "y": [
+      1300,
+      1650
+     ]
+    },
+    {
+     "jenis": "vinyet"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "1 FEBRUARI 1959",
+     "t": 0.3
+    },
+    {
+     "jenis": "judul",
+     "isi": "LALU...",
+     "t": 6.2,
+     "y": 520,
+     "warna": "#ff8a7a"
+    }
+   ],
+   "vo": "Malam 1 Februari, mereka mendirikan tenda di lereng gunung. Lalu terjadi sesuatu."
+  },
+  {
+   "latar": {
+    "langit": "polos",
+    "warna": "#2a3550",
+    "jauh": "tidak",
+    "tanah": "salju",
+    "horizon": 1550
+   },
+   "kamera": {
+    "zoom": [
+     1,
+     1.2
+    ],
+    "fokus": [
+     540,
+     1300
+    ]
+   },
+   "hit": 0.9,
+   "objek": [
+    {
+     "aset": "tenda",
+     "x": 560,
+     "y": 1560,
+     "s": 2.6,
+     "opsi": {
+      "robek": true,
+      "robekT": 0.6
+     }
+    },
+    {
+     "aset": "tanda",
+     "x": 780,
+     "y": 1050,
+     "s": 1,
+     "muncul": 2.8,
+     "opsi": {
+      "isi": "?"
+     }
+    }
+   ],
+   "efek": [
+    {
+     "jenis": "salju",
+     "n": 80,
+     "angin": 120
+    },
+    {
+     "jenis": "kilat",
+     "t": 0.9
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "judul",
+     "isi": "DIROBEK|DARI DALAM!",
+     "t": 1.6,
+     "y": 420,
+     "warna": [
+      "#fff",
+      "#ff8a7a"
+     ]
+    }
+   ],
+   "vo": "Tim pencari menemukan tenda itu robek. Anehnya, sobekannya dibuat dari dalam.",
+   "hl": [
+    "dalam."
+   ]
+  },
+  {
+   "latar": {
+    "langit": "malam",
+    "jauh": "hutan",
+    "tanah": "salju",
+    "bulan": [
+     850,
+     280,
+     110
+    ],
+    "awan": 3,
+    "bintang": 60,
+    "horizon": 900
+   },
+   "kamera": {
+    "y": [
+     60,
+     -40
+    ]
+   },
+   "objek": [
+    {
+     "aset": "jejak",
+     "x": 540,
+     "y": 1880,
+     "opsi": {
+      "n": 16,
+      "laju": 0.25
+     }
+    },
+    {
+     "aset": "termometer",
+     "x": 900,
+     "y": 1500,
+     "s": 0.9,
+     "muncul": 4,
+     "opsi": {
+      "kf": [
+       [
+        4.5,
+        0.9
+       ],
+       [
+        7.5,
+        0.12
+       ]
+      ]
+     }
+    }
+   ],
+   "efek": [
+    {
+     "jenis": "salju",
+     "n": 60
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "TANPA SEPATU",
+     "t": 2.5,
+     "y": 560
+    },
+    {
+     "jenis": "hitung",
+     "dari": 0,
+     "ke": -30,
+     "t": 5,
+     "lama": 2.5,
+     "y": 1250,
+     "x": 820,
+     "akhir": "°C",
+     "ukuran": 110,
+     "warna": "#9fd0ff"
+    }
+   ],
+   "vo": "Jejak kaki mengarah ke hutan. Banyak yang tanpa sepatu, di suhu sekitar minus 30 derajat."
+  },
+  {
+   "latar": {
+    "langit": "malam",
+    "jauh": "hutan",
+    "tanah": "salju",
+    "bulan": [
+     200,
+     320,
+     120
+    ],
+    "awan": 3,
+    "bintang": 60
+   },
+   "kamera": {
+    "zoom": [
+     1,
+     1.12
+    ],
+    "fokus": [
+     540,
+     1500
+    ]
+   },
+   "objek": [
+    {
+     "aset": "pohon",
+     "x": 540,
+     "y": 1350,
+     "s": 2,
+     "opsi": {
+      "jenis": "cemara",
+      "salju": true
+     }
+    },
+    {
+     "aset": "api_unggun",
+     "x": 540,
+     "y": 1640,
+     "s": 0.9,
+     "opsi": {
+      "padam": 2
+     }
+    }
+   ],
+   "efek": [
+    {
+     "jenis": "salju",
+     "n": 40
+    },
+    {
+     "jenis": "vinyet"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "judul",
+     "isi": "PAKAIAN TIPIS",
+     "t": 1.5,
+     "y": 480
+    }
+   ],
+   "vo": "Beberapa jasad ditemukan hanya memakai pakaian tipis, di dekat bekas api unggun."
+  },
+  {
+   "latar": {
+    "langit": "malam",
+    "jauh": "tidak",
+    "tanah": "salju",
+    "bulan": [
+     780,
+     280,
+     110
+    ],
+    "horizon": 1700
+   },
+   "kamera": {
+    "zoom": [
+     1.1,
+     1
+    ],
+    "y": [
+     -60,
+     40
+    ]
+   },
+   "objek": [
+    {
+     "aset": "gunung",
+     "x": 180,
+     "y": 1750,
+     "s": 1,
+     "opsi": {
+      "lebar": 700,
+      "tinggi": 900,
+      "warna": "#dfe6f0",
+      "salju": false
+     }
+    },
+    {
+     "aset": "gunung",
+     "x": 900,
+     "y": 1750,
+     "s": 1,
+     "balik": true,
+     "opsi": {
+      "lebar": 700,
+      "tinggi": 900,
+      "warna": "#cfd8e6",
+      "salju": false
+     }
+    }
+   ],
+   "efek": [
+    {
+     "jenis": "salju",
+     "n": 90
+    },
+    {
+     "jenis": "kabut",
+     "y": [
+      1400,
+      1700
+     ]
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "MEI 1959",
+     "t": 0.4
+    },
+    {
+     "jenis": "judul",
+     "isi": "BERBULAN-BULAN|KEMUDIAN",
+     "t": 1,
+     "y": 450,
+     "ukuran": 90,
+     "sampai": 6.5
+    },
+    {
+     "jenis": "stempel",
+     "isi": "TANPA LUKA LUAR",
+     "t": 7.5,
+     "y": 900,
+     "ukuran": 80,
+     "warna": "#ff6a5a"
+    }
+   ],
+   "vo": "Sebagian lagi ditemukan berbulan-bulan kemudian di jurang, dengan luka parah seperti tertabrak benda berat, tapi tanpa luka luar yang jelas."
+  },
+  {
+   "latar": {
+    "langit": "ruang",
+    "dinding": "#2f3542",
+    "malam": true,
+    "tanah": "lantai",
+    "horizon": 1450
+   },
+   "objek": [
+    {
+     "aset": "meja",
+     "x": 540,
+     "y": 1650,
+     "s": 1.6
+    },
+    {
+     "aset": "lampu_meja",
+     "x": 300,
+     "y": 1330,
+     "s": 1
+    },
+    {
+     "aset": "radiasi",
+     "x": 560,
+     "y": 900,
+     "s": 0.9,
+     "muncul": 0.3
+    }
+   ],
+   "hit": 0.3,
+   "efek": [
+    {
+     "jenis": "kilat",
+     "t": 0.3,
+     "warna": "#d8ff5a"
+    },
+    {
+     "jenis": "debu"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "judul",
+     "isi": "JEJAK RADIASI",
+     "t": 0.8,
+     "y": 400,
+     "warna": "#d8ff5a"
+    }
+   ],
+   "vo": "Pakaian beberapa korban bahkan mengandung jejak radiasi.",
+   "hl": [
+    "radiasi."
+   ]
+  },
+  {
+   "latar": {
+    "langit": "ruang",
+    "dinding": "#3a3f4e",
+    "malam": true,
+    "jendela": false,
+    "tanah": "lantai",
+    "horizon": 1500
+   },
+   "objek": [
+    {
+     "aset": "papan_bukti",
+     "x": 540,
+     "y": 1150,
+     "s": 1.4,
+     "opsi": {
+      "tali": 1
+     }
+    },
+    {
+     "aset": "ufo",
+     "x": 0,
+     "y": 0,
+     "s": 0.7,
+     "gerak": [
+      [
+       4,
+       -200,
+       380
+      ],
+      [
+       8,
+       1300,
+       300
+      ]
+     ]
+    },
+    {
+     "aset": "hantu",
+     "x": 860,
+     "y": 1700,
+     "s": 0.8,
+     "muncul": 3
+    }
+   ],
+   "tokoh": [
+    {
+     "id": "p1",
+     "x": 260,
+     "y": 1780,
+     "s": 1.1,
+     "aksi": [
+      [
+       0,
+       "tunjuk"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "bingung"
+      ]
+     ],
+     "hadap": 1
+    },
+    {
+     "id": "p4",
+     "x": 540,
+     "y": 1800,
+     "s": 1.1,
+     "aksi": [
+      [
+       0,
+       "pikir"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "bingung"
+      ]
+     ]
+    }
+   ],
+   "efek": [
+    {
+     "jenis": "debu"
+    }
+   ],
+   "hit": 8.6,
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "TEORI-TEORI",
+     "t": 0.4
+    },
+    {
+     "jenis": "stempel",
+     "isi": "RAHASIA",
+     "t": 8.5,
+     "y": 700
+    }
+   ],
+   "vo": "Teori pun bermunculan: uji senjata rahasia, serangan, makhluk misterius, sampai UFO. Pihak Soviet hanya menyebut penyebabnya \"kekuatan alam yang tak tertahankan\"."
+  },
+  {
+   "latar": {
+    "langit": "malam",
+    "jauh": "gunung",
+    "tanah": "salju",
+    "bulan": [
+     250,
+     280,
+     110
+    ],
+    "awan": 3,
+    "bintang": 60
+   },
+   "hit": 3.6,
+   "objek": [
+    {
+     "aset": "tenda",
+     "x": 560,
+     "y": 1420,
+     "s": 1.1
+    },
+    {
+     "aset": "longsoran",
+     "x": 0,
+     "y": 900,
+     "s": 1,
+     "opsi": {
+      "mulai": 2,
+      "lama": 2.5
+     }
+    }
+   ],
+   "tokoh": [
+    {
+     "id": "p0",
+     "s": 0.8,
+     "aksi": [
+      [
+       0,
+       "lari"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "takut"
+      ]
+     ],
+     "muncul": 3.8,
+     "pindah": [
+      [
+       3.8,
+       600,
+       1480
+      ],
+      [
+       11,
+       980,
+       1560,
+       "lin"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "s": 0.8,
+     "aksi": [
+      [
+       0,
+       "lari"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "takut"
+      ]
+     ],
+     "muncul": 4.0,
+     "pindah": [
+      [
+       4.0,
+       640,
+       1500
+      ],
+      [
+       11,
+       1010,
+       1580,
+       "lin"
+      ]
+     ]
+    },
+    {
+     "id": "p2",
+     "s": 0.8,
+     "aksi": [
+      [
+       0,
+       "lari"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "takut"
+      ]
+     ],
+     "muncul": 4.2,
+     "pindah": [
+      [
+       4.2,
+       680,
+       1520
+      ],
+      [
+       11,
+       1040,
+       1600,
+       "lin"
+      ]
+     ]
+    },
+    {
+     "id": "p3",
+     "s": 0.8,
+     "aksi": [
+      [
+       0,
+       "lari"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "takut"
+      ]
+     ],
+     "muncul": 4.4,
+     "pindah": [
+      [
+       4.4,
+       720,
+       1540
+      ],
+      [
+       11,
+       1070,
+       1620,
+       "lin"
+      ]
+     ]
+    }
+   ],
+   "efek": [
+    {
+     "jenis": "salju",
+     "n": 140,
+     "angin": 200
+    },
+    {
+     "jenis": "kilat",
+     "t": 3.6
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "2020",
+     "t": 0.3
+    },
+    {
+     "jenis": "judul",
+     "isi": "LONGSORAN|SALJU",
+     "t": 0.8,
+     "y": 450
+    }
+   ],
+   "vo": "Tahun 2020, penyelidikan ulang Rusia menyimpulkan penyebabnya longsoran salju kecil yang membuat mereka panik dan kabur dari tenda.",
+   "hl": [
+    "longsoran",
+    "salju"
+   ]
+  },
+  {
+   "latar": {
+    "langit": "malam",
+    "jauh": "gunung",
+    "tanah": "salju",
+    "bulan": [
+     540,
+     560,
+     200
+    ],
+    "awan": 3,
+    "bintang": 60
+   },
+   "kamera": {
+    "zoom": [
+     1,
+     1.1
+    ]
+   },
+   "objek": [
+    {
+     "aset": "tenda",
+     "x": 540,
+     "y": 1500,
+     "s": 1,
+     "opsi": {
+      "robek": true
+     }
+    },
+    {
+     "aset": "hantu",
+     "x": 540,
+     "y": 1200,
+     "s": 1.2,
+     "gerak": [
+      [
+       0,
+       400,
+       1200
+      ],
+      [
+       10,
+       700,
+       1150
+      ]
+     ],
+     "muncul": 1
+    }
+   ],
+   "efek": [
+    {
+     "jenis": "salju",
+     "n": 60
+    },
+    {
+     "jenis": "kabut",
+     "y": [
+      1350,
+      1650
+     ]
+    },
+    {
+     "jenis": "vinyet"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "judul",
+     "isi": "MENURUTMU?",
+     "t": 2,
+     "y": 420,
+     "warna": "#ffd27a",
+     "ukuran": 130
+    },
+    {
+     "jenis": "label",
+     "isi": "TULIS DI KOMENTAR",
+     "t": 5,
+     "y": 640
+    }
+   ],
+   "vo": "Tapi sebagian orang masih belum percaya. Menurutmu, apa yang sebenarnya terjadi malam itu? Tulis di kolom komentar."
+  }
+ ]
+}
