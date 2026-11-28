@@ -6,7 +6,7 @@ Hasil:  projects/<slug>/out/<slug>.html  (+ vo.wav gabungan, <slug>.srt)
 import json, os, re, subprocess, sys, base64, glob
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LIBS = ['core', 'tokoh', 'properti', 'latar', 'efek', 'teks', 'adegan']
+LIBS = ['core', 'tokoh', 'properti', 'latar', 'efek', 'horor', 'teks', 'adegan']
 RASIO = {'9:16': (1080, 1920), '16:9': (1920, 1080), '1:1': (1080, 1080), '4:5': (1080, 1350)}
 
 

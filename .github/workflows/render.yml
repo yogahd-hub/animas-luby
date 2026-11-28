@@ -18,7 +18,7 @@ jobs:
         id: p
         run: |
           if [ -n "${{ github.event.inputs.proyek }}" ]; then L="${{ github.event.inputs.proyek }}";
-          else L=$(git diff --name-only HEAD~1 HEAD -- projects | cut -d/ -f2 | sort -u | grep -v '^katalog$' | tr '\n' ' '); fi
+          else L=$(git diff --name-only HEAD~1 HEAD -- projects | cut -d/ -f2 | sort -u | grep -v '^katalog' | tr '\n' ' '); fi
           echo "list=$L" >> $GITHUB_OUTPUT; echo "Proyek: $L"
       - uses: actions/setup-python@v5
         if: steps.p.outputs.list != ''

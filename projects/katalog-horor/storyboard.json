@@ -1,0 +1,1153 @@
+{
+ "judul": "Katalog Horor",
+ "tema": "horor",
+ "tokoh": {
+  "agen": {
+   "tipe": "dewasa",
+   "rambut": "pendek",
+   "baju": "jas",
+   "warnaBaju": "#15171c",
+   "celana": "#15171c",
+   "aksesori": [
+    "kacamata_hitam"
+   ],
+   "kulit": 1
+  },
+  "detektif": {
+   "tipe": "dewasa",
+   "rambut": "pendek",
+   "baju": "jaket",
+   "warnaBaju": "#8a6a44",
+   "topi": "koboi",
+   "warnaTopi": "#5a4630",
+   "aksesori": [
+    "senter",
+    "kumis"
+   ],
+   "kulit": 2
+  },
+  "anak": {
+   "tipe": "anak",
+   "rambut": "poni",
+   "baju": "kaos",
+   "warnaBaju": "#c2452d",
+   "aksesori": [
+    "lentera"
+   ],
+   "kulit": 1
+  }
+ },
+ "adegan": [
+  {
+   "tema": "arsip",
+   "latar": {
+    "langit": "polos",
+    "warna": "#2a2630",
+    "jauh": "tidak",
+    "tanah": "#1e1a22",
+    "horizon": 1900
+   },
+   "objek": [
+    {
+     "aset": "rumah_hantu",
+     "x": 270,
+     "y": 780,
+     "s": 0.55,
+     "opsi": {
+      "pintuT": 1
+     }
+    },
+    {
+     "aset": "nisan",
+     "x": 810,
+     "y": 780,
+     "s": 0.35,
+     "opsi": {
+      "n": 3
+     }
+    },
+    {
+     "aset": "pohon_seram",
+     "x": 270,
+     "y": 1260,
+     "s": 0.5,
+     "opsi": {}
+    },
+    {
+     "aset": "gagak",
+     "x": 810,
+     "y": 1260,
+     "s": 0.7,
+     "opsi": {}
+    },
+    {
+     "aset": "kelelawar",
+     "x": 270,
+     "y": 1590,
+     "s": 0.4,
+     "opsi": {}
+    },
+    {
+     "aset": "sarang_laba",
+     "x": 810,
+     "y": 1590,
+     "s": 0.55,
+     "opsi": {
+      "turun": 0.5
+     }
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "rumah_hantu",
+     "x": 270,
+     "y": 840,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "nisan",
+     "x": 810,
+     "y": 840,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "pohon_seram",
+     "x": 270,
+     "y": 1320,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "gagak",
+     "x": 810,
+     "y": 1320,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "kelelawar",
+     "x": 270,
+     "y": 1800,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "sarang_laba",
+     "x": 810,
+     "y": 1800,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "HOROR · MISTERI · KONSPIRASI 1",
+     "t": 0,
+     "y": 200,
+     "ukuran": 46
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "tema": "arsip",
+   "latar": {
+    "langit": "polos",
+    "warna": "#2a2630",
+    "jauh": "tidak",
+    "tanah": "#1e1a22",
+    "horizon": 1900
+   },
+   "objek": [
+    {
+     "aset": "lilin",
+     "x": 270,
+     "y": 780,
+     "s": 0.7,
+     "opsi": {}
+    },
+    {
+     "aset": "boneka",
+     "x": 810,
+     "y": 780,
+     "s": 0.7,
+     "opsi": {
+      "tolehT": 1
+     }
+    },
+    {
+     "aset": "pintu",
+     "x": 270,
+     "y": 1260,
+     "s": 0.5,
+     "opsi": {
+      "buka": 0.5
+     }
+    },
+    {
+     "aset": "sosok",
+     "x": 810,
+     "y": 1260,
+     "s": 0.42,
+     "opsi": {}
+    },
+    {
+     "aset": "mata_gelap",
+     "x": 270,
+     "y": 1590,
+     "s": 0.35,
+     "opsi": {}
+    },
+    {
+     "aset": "pocong",
+     "x": 810,
+     "y": 1740,
+     "s": 0.48,
+     "opsi": {
+      "lompat": true
+     }
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "lilin",
+     "x": 270,
+     "y": 840,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "boneka",
+     "x": 810,
+     "y": 840,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "pintu",
+     "x": 270,
+     "y": 1320,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "sosok",
+     "x": 810,
+     "y": 1320,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "mata_gelap",
+     "x": 270,
+     "y": 1800,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "pocong",
+     "x": 810,
+     "y": 1800,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "HOROR · MISTERI · KONSPIRASI 2",
+     "t": 0,
+     "y": 200,
+     "ukuran": 46
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "tema": "arsip",
+   "latar": {
+    "langit": "polos",
+    "warna": "#2a2630",
+    "jauh": "tidak",
+    "tanah": "#1e1a22",
+    "horizon": 1900
+   },
+   "objek": [
+    {
+     "aset": "kuntilanak",
+     "x": 270,
+     "y": 780,
+     "s": 0.55,
+     "opsi": {}
+    },
+    {
+     "aset": "tengkorak",
+     "x": 810,
+     "y": 780,
+     "s": 0.7,
+     "opsi": {}
+    },
+    {
+     "aset": "peti_mati",
+     "x": 270,
+     "y": 1260,
+     "s": 0.5,
+     "opsi": {
+      "buka": 1
+     }
+    },
+    {
+     "aset": "sumur",
+     "x": 810,
+     "y": 1260,
+     "s": 0.6,
+     "opsi": {}
+    },
+    {
+     "aset": "cermin",
+     "x": 270,
+     "y": 1740,
+     "s": 0.5,
+     "opsi": {
+      "muncul": 1
+     }
+    },
+    {
+     "aset": "lampu_gantung",
+     "x": 810,
+     "y": 1780,
+     "s": 0.45,
+     "opsi": {}
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "kuntilanak",
+     "x": 270,
+     "y": 840,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "tengkorak",
+     "x": 810,
+     "y": 840,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "peti_mati",
+     "x": 270,
+     "y": 1320,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "sumur",
+     "x": 810,
+     "y": 1320,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "cermin",
+     "x": 270,
+     "y": 1800,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "lampu_gantung",
+     "x": 810,
+     "y": 1800,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "HOROR · MISTERI · KONSPIRASI 3",
+     "t": 0,
+     "y": 200,
+     "ukuran": 46
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "tema": "arsip",
+   "latar": {
+    "langit": "polos",
+    "warna": "#2a2630",
+    "jauh": "tidak",
+    "tanah": "#1e1a22",
+    "horizon": 1900
+   },
+   "objek": [
+    {
+     "aset": "tv_rusak",
+     "x": 270,
+     "y": 780,
+     "s": 0.55,
+     "opsi": {}
+    },
+    {
+     "aset": "radio_tua",
+     "x": 810,
+     "y": 780,
+     "s": 0.55,
+     "opsi": {}
+    },
+    {
+     "aset": "telepon_tua",
+     "x": 270,
+     "y": 1260,
+     "s": 0.6,
+     "opsi": {
+      "dering": 0.5
+     }
+    },
+    {
+     "aset": "perekam",
+     "x": 810,
+     "y": 1260,
+     "s": 0.55,
+     "opsi": {}
+    },
+    {
+     "aset": "cctv",
+     "x": 270,
+     "y": 1740,
+     "s": 0.7,
+     "opsi": {}
+    },
+    {
+     "aset": "dokumen_rahasia",
+     "x": 810,
+     "y": 1740,
+     "s": 0.5,
+     "opsi": {
+      "coret": 0.3,
+      "stempel": 1.5
+     }
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "tv_rusak",
+     "x": 270,
+     "y": 840,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "radio_tua",
+     "x": 810,
+     "y": 840,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "telepon_tua",
+     "x": 270,
+     "y": 1320,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "perekam",
+     "x": 810,
+     "y": 1320,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "cctv",
+     "x": 270,
+     "y": 1800,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "dokumen_rahasia",
+     "x": 810,
+     "y": 1800,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "HOROR · MISTERI · KONSPIRASI 4",
+     "t": 0,
+     "y": 200,
+     "ukuran": 46
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "tema": "arsip",
+   "latar": {
+    "langit": "polos",
+    "warna": "#2a2630",
+    "jauh": "tidak",
+    "tanah": "#1e1a22",
+    "horizon": 1900
+   },
+   "objek": [
+    {
+     "aset": "foto_polaroid",
+     "x": 270,
+     "y": 780,
+     "s": 0.7,
+     "opsi": {}
+    },
+    {
+     "aset": "peta",
+     "x": 810,
+     "y": 780,
+     "s": 0.4,
+     "opsi": {
+      "rute": 0.2
+     }
+    },
+    {
+     "aset": "buku_kuno",
+     "x": 270,
+     "y": 1260,
+     "s": 0.55,
+     "opsi": {}
+    },
+    {
+     "aset": "bola_kristal",
+     "x": 810,
+     "y": 1260,
+     "s": 0.6,
+     "opsi": {}
+    },
+    {
+     "aset": "alien",
+     "x": 270,
+     "y": 1740,
+     "s": 0.6,
+     "opsi": {}
+    },
+    {
+     "aset": "lingkaran_tanaman",
+     "x": 810,
+     "y": 1740,
+     "s": 0.3,
+     "opsi": {
+      "t": 0
+     }
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "foto_polaroid",
+     "x": 270,
+     "y": 840,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "peta",
+     "x": 810,
+     "y": 840,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "buku_kuno",
+     "x": 270,
+     "y": 1320,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "bola_kristal",
+     "x": 810,
+     "y": 1320,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "alien",
+     "x": 270,
+     "y": 1800,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "lingkaran_tanaman",
+     "x": 810,
+     "y": 1800,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "HOROR · MISTERI · KONSPIRASI 5",
+     "t": 0,
+     "y": 200,
+     "ukuran": 46
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "tema": "arsip",
+   "latar": {
+    "langit": "polos",
+    "warna": "#2a2630",
+    "jauh": "tidak",
+    "tanah": "#1e1a22",
+    "horizon": 1900
+   },
+   "objek": [
+    {
+     "aset": "piramida_mata",
+     "x": 270,
+     "y": 780,
+     "s": 0.42,
+     "opsi": {}
+    },
+    {
+     "aset": "satelit",
+     "x": 810,
+     "y": 630,
+     "s": 0.6,
+     "opsi": {}
+    },
+    {
+     "aset": "menara_sinyal",
+     "x": 270,
+     "y": 1260,
+     "s": 0.38,
+     "opsi": {}
+    },
+    {
+     "aset": "helikopter",
+     "x": 810,
+     "y": 1260,
+     "s": 0.45,
+     "opsi": {
+      "sorot": true
+     }
+    },
+    {
+     "aset": "van_hitam",
+     "x": 270,
+     "y": 1740,
+     "s": 0.45,
+     "opsi": {}
+    },
+    {
+     "aset": "kacamata_hitam",
+     "x": 810,
+     "y": 1740,
+     "s": 0.7,
+     "opsi": {}
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "piramida_mata",
+     "x": 270,
+     "y": 840,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "satelit",
+     "x": 810,
+     "y": 840,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "menara_sinyal",
+     "x": 270,
+     "y": 1320,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "helikopter",
+     "x": 810,
+     "y": 1320,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "van_hitam",
+     "x": 270,
+     "y": 1800,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "kacamata_hitam",
+     "x": 810,
+     "y": 1800,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "HOROR · MISTERI · KONSPIRASI 6",
+     "t": 0,
+     "y": 200,
+     "ukuran": 46
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "tema": "arsip",
+   "latar": {
+    "langit": "polos",
+    "warna": "#2a2630",
+    "jauh": "tidak",
+    "tanah": "#1e1a22",
+    "horizon": 1900
+   },
+   "objek": [
+    {
+     "aset": "gembok",
+     "x": 270,
+     "y": 780,
+     "s": 0.7,
+     "opsi": {
+      "buka": 1.5
+     }
+    },
+    {
+     "aset": "sidik_jari",
+     "x": 810,
+     "y": 780,
+     "s": 0.7,
+     "opsi": {}
+    },
+    {
+     "aset": "tanda_tangan_pindai",
+     "x": 270,
+     "y": 1110,
+     "s": 0.4,
+     "opsi": {}
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "label",
+     "isi": "gembok",
+     "x": 270,
+     "y": 840,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "sidik_jari",
+     "x": 810,
+     "y": 840,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "label",
+     "isi": "tanda_tangan_pindai",
+     "x": 270,
+     "y": 1320,
+     "ukuran": 28,
+     "t": 0
+    },
+    {
+     "jenis": "kicker",
+     "isi": "HOROR · MISTERI · KONSPIRASI 7",
+     "t": 0,
+     "y": 200,
+     "ukuran": 46
+    }
+   ],
+   "vo": "x x x x x x x x x x "
+  },
+  {
+   "tema": "malam",
+   "latar": {
+    "langit": "malam",
+    "jauh": "kuburan",
+    "tanah": "#2a2a26",
+    "bulan": [
+     800,
+     300,
+     140
+    ],
+    "awan": 3
+   },
+   "objek": [
+    {
+     "aset": "pohon_seram",
+     "x": 200,
+     "y": 1500,
+     "s": 0.9
+    },
+    {
+     "aset": "gagak",
+     "x": 260,
+     "y": 1080,
+     "s": 0.8,
+     "opsi": {
+      "diam": true
+     }
+    },
+    {
+     "aset": "kelelawar",
+     "x": 600,
+     "y": 500
+    }
+   ],
+   "tokoh": [
+    {
+     "id": "anak",
+     "x": 700,
+     "y": 1650,
+     "aksi": [
+      [
+       0,
+       "takut"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "takut"
+      ]
+     ]
+    }
+   ],
+   "efek": [
+    {
+     "jenis": "kabut",
+     "y": [
+      1250,
+      1550
+     ]
+    },
+    {
+     "jenis": "vinyet"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "LATAR · KUBURAN · malam",
+     "t": 0,
+     "y": 200,
+     "ukuran": 46
+    }
+   ],
+   "vo": "x x x x x x x x x x x x "
+  },
+  {
+   "tema": "horor",
+   "latar": {
+    "langit": "koridor",
+    "tanah": "lantai",
+    "horizon": 1300
+   },
+   "objek": [
+    {
+     "aset": "lampu_gantung",
+     "x": 540,
+     "y": 560,
+     "s": 1
+    },
+    {
+     "aset": "sosok",
+     "x": 540,
+     "y": 1200,
+     "s": 0.6
+    },
+    {
+     "aset": "boneka",
+     "x": 820,
+     "y": 1700,
+     "s": 0.8,
+     "opsi": {
+      "tolehT": 2
+     }
+    }
+   ],
+   "tokoh": [],
+   "efek": [
+    {
+     "jenis": "lampu_kedip"
+    },
+    {
+     "jenis": "vinyet"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "LATAR · KORIDOR · horor",
+     "t": 0,
+     "y": 200,
+     "ukuran": 46
+    }
+   ],
+   "vo": "x x x x x x x x x x x x "
+  },
+  {
+   "tema": "merah_darah",
+   "latar": {
+    "langit": "malam",
+    "jauh": "hutan_gelap",
+    "tanah": "#1a0a0a",
+    "bulan": [
+     540,
+     380,
+     180
+    ]
+   },
+   "objek": [
+    {
+     "aset": "kuntilanak",
+     "x": 760,
+     "y": 1400,
+     "s": 0.8
+    },
+    {
+     "aset": "mata_gelap",
+     "x": 300,
+     "y": 1100,
+     "opsi": {
+      "n": 4
+     }
+    }
+   ],
+   "tokoh": [
+    {
+     "id": "detektif",
+     "x": 300,
+     "y": 1700,
+     "aksi": [
+      [
+       0,
+       "senter"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "takut"
+      ]
+     ]
+    }
+   ],
+   "efek": [
+    {
+     "jenis": "kabut_merah",
+     "y": [
+      1300,
+      1600
+     ]
+    },
+    {
+     "jenis": "denyut_merah"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "LATAR · HUTAN_GELAP · merah_darah",
+     "t": 0,
+     "y": 200,
+     "ukuran": 46
+    }
+   ],
+   "vo": "x x x x x x x x x x x x "
+  },
+  {
+   "tema": "malam_hijau",
+   "latar": {
+    "langit": "koridor",
+    "tanah": "lantai",
+    "horizon": 1300
+   },
+   "objek": [
+    {
+     "aset": "pocong",
+     "x": 540,
+     "y": 1350,
+     "s": 0.7,
+     "opsi": {
+      "lompat": true
+     }
+    }
+   ],
+   "tokoh": [],
+   "efek": [
+    {
+     "jenis": "cctv"
+    },
+    {
+     "jenis": "butir"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "LATAR · CCTV · malam_hijau",
+     "t": 0,
+     "y": 200,
+     "ukuran": 46
+    }
+   ],
+   "vo": "x x x x x x x x x x x x "
+  },
+  {
+   "tema": "arsip",
+   "latar": {
+    "langit": "ruang",
+    "dinding": "#3a342a",
+    "tanah": "lantai"
+   },
+   "objek": [
+    {
+     "aset": "meja",
+     "x": 540,
+     "y": 1650,
+     "s": 1.5
+    },
+    {
+     "aset": "perekam",
+     "x": 540,
+     "y": 1330,
+     "s": 0.8
+    },
+    {
+     "aset": "dokumen_rahasia",
+     "x": 540,
+     "y": 1000,
+     "s": 0.9
+    }
+   ],
+   "tokoh": [
+    {
+     "id": "agen",
+     "x": 860,
+     "y": 1750,
+     "s": 1.1,
+     "aksi": [
+      [
+       0,
+       "bicara"
+      ]
+     ],
+     "ekspresi": [
+      [
+       0,
+       "licik"
+      ]
+     ]
+    }
+   ],
+   "efek": [
+    {
+     "jenis": "vhs"
+    },
+    {
+     "jenis": "butir"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "LATAR · VHS · arsip",
+     "t": 0,
+     "y": 200,
+     "ukuran": 46
+    }
+   ],
+   "vo": "x x x x x x x x x x x x "
+  },
+  {
+   "tema": "horor",
+   "latar": {
+    "langit": "malam",
+    "jauh": "hutan_gelap",
+    "tanah": "#1a1a1e"
+   },
+   "objek": [
+    {
+     "aset": "sosok",
+     "x": 700,
+     "y": 1500,
+     "s": 0.7
+    },
+    {
+     "aset": "nisan",
+     "x": 300,
+     "y": 1650,
+     "s": 0.6,
+     "opsi": {
+      "n": 2
+     }
+    }
+   ],
+   "tokoh": [],
+   "efek": [
+    {
+     "jenis": "gelap_senter"
+    }
+   ],
+   "teks": [
+    {
+     "jenis": "kicker",
+     "isi": "LATAR · SENTER · horor",
+     "t": 0,
+     "y": 200,
+     "ukuran": 46
+    }
+   ],
+   "vo": "x x x x x x x x x x x x "
+  }
+ ],
+ "caption": false
+}

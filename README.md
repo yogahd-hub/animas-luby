@@ -19,10 +19,20 @@ Lokal: `python tools/build.py projects/<slug>` lalu `python tools/render.py proj
 | `properti.js` | 40+ benda bergerak (tenda, pohon ×5, api unggun, kastil, UFO, hantu, kucing, mobil, papan bukti, longsoran, dst.) |
 | `latar.js` | latar berlapis: langit (malam/siang/senja/fajar/ruang/polos), jauh (gunung/bukit/kota/hutan/laut), tanah (salju/rumput/pasir/lantai/aspal/air) |
 | `efek.js` | salju, hujan, kabut, bara, kilau, konfeti, daun, gelembung, garis cepat, petir, debu, cahaya, vinyet, kilat, glitch, butir film, tekstur kertas |
+| `horor.js` | **paket horor · misteri · konspirasi**: lihat daftar di bawah |
 | `teks.js` | judul pop/geser, kicker, label, stempel, ketik, penghitung angka, balon kata |
 | `adegan.js` | perakit adegan dari JSON |
 
-Lihat semuanya bergerak: `projects/katalog/` (build lalu buka HTML-nya).
+Lihat semuanya bergerak: `projects/katalog/` dan `projects/katalog-horor/` (build lalu buka HTML-nya).
+
+### Paket horor · misteri · konspirasi (`lib/horor.js`)
+- **Horor:** rumah_hantu (jendela berkedip, pintu terbuka), nisan, pohon_seram (bermata), gagak, kelelawar, sarang_laba (laba-laba turun), lilin (bisa padam), boneka (menoleh), pintu (terbuka + cahaya), sosok (bayangan tinggi bermata merah), mata_gelap, pocong (melompat), kuntilanak (melayang), tengkorak, peti_mati (tutup terbuka), sumur, cermin (sosok muncul), lampu_gantung (berayun & kedip)
+- **Misteri / bukti:** tv_rusak, radio_tua (gelombang), telepon_tua (berdering), perekam (pita berputar), cctv, dokumen_rahasia (sensor + stempel TOP SECRET), foto_polaroid, peta (rute + tanda X), buku_kuno (rune bercahaya), bola_kristal, gembok, sidik_jari, tanda_tangan_pindai (garis pindai)
+- **Konspirasi:** alien, lingkaran_tanaman, piramida_mata, satelit, menara_sinyal, helikopter (lampu sorot), van_hitam, kacamata_hitam
+- **Tokoh:** baju `jas` (+dasi) dan aksesori `kacamata_hitam` untuk agen rahasia
+- **Latar:** `langit:"koridor"` (lorong berpintu), `jauh:"kuburan"`, `jauh:"hutan_gelap"`
+- **Efek:** gelap_senter (gelap total, hanya lingkar senter), statis (TV rusak), lampu_kedip, bayangan_lewat, redaksi (garis sensor hitam), vhs (REC + tanggal), cctv (bingkai kamera + jam), kabut_merah, denyut_merah, tulisan_dinding
+- **Tema:** malam_hijau (night vision), merah_darah, arsip
 
 ## Skema `storyboard.json`
 ```json
@@ -50,8 +60,8 @@ Lihat semuanya bergerak: `projects/katalog/` (build lalu buka HTML-nya).
 - Adegan khusus bisa ditulis kode sendiri: letakkan `*.js` di folder proyek dan tandai adegan `"kustom": true`.
 
 ### Nilai pilihan
-- **tema**: malam, siang, senja, fajar, horor, ceria, pastel, retro, sepia, neon
-- **tokoh.tipe**: dewasa, anak, lansia, chibi, besar · **rambut**: pendek, jabrik, panjang, kuncir, keriting, poni, botak, hijab · **topi**: kupluk, topi, ushanka, helm, caping, peci, koboi · **baju**: kaos, jaket, kemeja, gamis, rok · **aksesori**: ransel, syal, kacamata, kumis, jenggot, senter, lentera · **mata**: besar, titik
+- **tema**: malam, siang, senja, fajar, horor, ceria, pastel, retro, sepia, neon, malam_hijau, merah_darah, arsip
+- **tokoh.tipe**: dewasa, anak, lansia, chibi, besar · **rambut**: pendek, jabrik, panjang, kuncir, keriting, poni, botak, hijab · **topi**: kupluk, topi, ushanka, helm, caping, peci, koboi · **baju**: kaos, jaket, kemeja, gamis, rok, jas · **aksesori**: ransel, syal, kacamata, kacamata_hitam, kumis, jenggot, senter, lentera · **mata**: besar, titik
 - **aksi**: diam, jalan, lari, lambai, lambai2, tunjuk, kaget, takut, bicara, angguk, geleng, lompat, sorak, pikir, sedih, marah, senter, angkat, duduk, tidur
 - **ekspresi**: netral, senang, tertawa, kaget, takut, sedih, marah, bingung, licik, jijik
 
