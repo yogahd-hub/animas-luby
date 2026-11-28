@@ -28,6 +28,7 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji fonts-dejavu
           pip install -q playwright pillow && python -m playwright install --with-deps chromium
+          npm ci --silent || npm install --silent
       - name: Build + render
         if: steps.p.outputs.list != ''
         run: |

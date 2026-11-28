@@ -1,0 +1,26 @@
+{
+  "name": "repo-al",
+  "version": "1.0.0",
+  "description": "Perpustakaan aset animasi **kode (HTML/SVG)** untuk semua proyek video. Tiap video cukup ditulis sebagai `storyboard.json`; tokoh, benda, latar, efek, dan teks diambil dari perpustakaan, lalu GitHub Actions merender MP4 ke **Releases**.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yogahd-hub/animas-luby.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/yogahd-hub/animas-luby/issues"
+  },
+  "homepage": "https://github.com/yogahd-hub/animas-luby#readme",
+  "dependencies": {
+    "gsap": "^3.15.1"
+  }
+}

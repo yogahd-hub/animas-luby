@@ -6,7 +6,8 @@ Hasil:  projects/<slug>/out/<slug>.html  (+ vo.wav gabungan, <slug>.srt)
 import json, os, re, subprocess, sys, base64, glob
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LIBS = ['core', 'tokoh', 'properti', 'latar', 'efek', 'horor', 'teks', 'adegan']
+LIBS = ['core', 'tokoh', 'properti', 'latar', 'efek', 'horor', 'teks', 'gerak', 'adegan']
+GSAP = ['gsap', 'SplitText', 'CustomEase', 'CustomWiggle', 'DrawSVGPlugin', 'MotionPathPlugin', 'ScrambleTextPlugin']
 RASIO = {'9:16': (1080, 1920), '16:9': (1920, 1080), '1:1': (1080, 1080), '4:5': (1080, 1350)}
 
 
@@ -122,7 +123,11 @@ def main(pdir):
         if ext in ('jpg', 'jpeg', 'png', 'webp'):
             gam[os.path.basename(f)] = f'data:image/{"jpeg" if ext=="jpg" else ext};base64,' + base64.b64encode(open(f, 'rb').read()).decode()
     G = {'tema': sb.get('tema', 'malam'), 'gaya': sb.get('gaya', {}), 'tokoh': sb.get('tokoh', {}), 'gambar': gam}
-    lib = '\n'.join(open(os.path.join(ROOT, 'lib', n + '.js')).read() for n in LIBS)
+    gd = os.path.join(ROOT, 'node_modules', 'gsap', 'dist')
+    if not os.path.isdir(gd):
+        subprocess.run(['npm', 'install', '--silent'], cwd=ROOT)
+    lib = ''.join(open(os.path.join(gd, n + '.min.js')).read() + '\n' for n in GSAP if os.path.exists(os.path.join(gd, n + '.min.js')))
+    lib += '\n'.join(open(os.path.join(ROOT, 'lib', n + '.js')).read() for n in LIBS)
     extra = ''.join(open(f).read() + '\n' for f in sorted(glob.glob(os.path.join(pdir, '*.js'))))  # kode adegan kustom (opsional)
     scenes = 'const G=' + json.dumps(G, ensure_ascii=False) + ';\n' + extra
     for i, a in enumerate(A, 1):

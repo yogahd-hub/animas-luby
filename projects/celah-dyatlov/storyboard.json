@@ -186,6 +186,9 @@
     },
     {
      "jenis": "vinyet"
+    },
+    {
+     "jenis": "butir"
     }
    ],
    "objek": [
@@ -207,24 +210,45 @@
        1250
       ]
      ]
+    },
+    {
+     "aset": "gagak",
+     "x": -100,
+     "y": 700,
+     "s": 0.9,
+     "gerak": [
+      [
+       0,
+       -100,
+       700
+      ],
+      [
+       6,
+       1250,
+       520
+      ]
+     ]
     }
    ],
    "teks": [
     {
-     "jenis": "kicker",
+     "jenis": "kinetik",
      "isi": "URAL UTARA · 1959",
-     "t": 0.4
+     "t": 0.3,
+     "y": 250,
+     "ukuran": 56,
+     "efek": "acak",
+     "warna": "#ffb23a"
     },
     {
-     "jenis": "judul",
-     "isi": "CELAH|DYATLOV",
-     "t": 1.2,
-     "y": 480,
-     "ukuran": 150,
-     "warna": [
-      "#fff",
-      "#cfe6ff"
-     ]
+     "jenis": "kinetik",
+     "isi": "CELAH|[DYATLOV]",
+     "t": 1.1,
+     "y": 520,
+     "ukuran": 160,
+     "efek": "jatuh",
+     "mode": "huruf",
+     "sorot": "#cfe6ff"
     }
    ],
    "vo": "Februari 1959, sembilan pendaki ditemukan tewas di pegunungan Ural, Rusia. Dan sampai sekarang, kematian mereka masih jadi perdebatan.",
@@ -560,7 +584,19 @@
      "y": 420
     }
    ],
-   "vo": "Mereka mahasiswa berpengalaman, dipimpin Igor Dyatlov, mendaki menuju gunung yang oleh suku Mansi disebut Kholat Syakhl: Gunung Mati."
+   "vo": "Mereka mahasiswa berpengalaman, dipimpin Igor Dyatlov, mendaki menuju gunung yang oleh suku Mansi disebut Kholat Syakhl: Gunung Mati.",
+   "gsap": [
+    {
+     "el": "teks:0",
+     "t": 1,
+     "dur": 0.8,
+     "dari": {
+      "y": -80,
+      "opacity": 0
+     },
+     "ease": "elastic.out(1,0.4)"
+    }
+   ]
   },
   {
    "latar": {
@@ -874,6 +910,15 @@
      "opsi": {
       "nyala": true
      }
+    },
+    {
+     "aset": "mata_gelap",
+     "x": 540,
+     "y": 1100,
+     "opsi": {
+      "n": 4,
+      "mulai": 4.5
+     }
     }
    ],
    "efek": [
@@ -895,16 +940,23 @@
    ],
    "teks": [
     {
-     "jenis": "kicker",
+     "jenis": "kinetik",
      "isi": "1 FEBRUARI 1959",
-     "t": 0.3
+     "t": 0.3,
+     "y": 250,
+     "ukuran": 60,
+     "efek": "acak",
+     "warna": "#ffb23a"
     },
     {
-     "jenis": "judul",
+     "jenis": "kinetik",
      "isi": "LALU...",
      "t": 6.2,
-     "y": 520,
-     "warna": "#ff8a7a"
+     "y": 560,
+     "ukuran": 150,
+     "efek": "kabur",
+     "warna": "#ff8a7a",
+     "getar": 7
     }
    ],
    "vo": "Malam 1 Februari, mereka mendirikan tenda di lereng gunung. Lalu terjadi sesuatu."
@@ -959,18 +1011,22 @@
     {
      "jenis": "kilat",
      "t": 0.9
+    },
+    {
+     "jenis": "denyut_merah",
+     "t": 1
     }
    ],
    "teks": [
     {
-     "jenis": "judul",
-     "isi": "DIROBEK|DARI DALAM!",
-     "t": 1.6,
-     "y": 420,
-     "warna": [
-      "#fff",
-      "#ff8a7a"
-     ]
+     "jenis": "kinetik",
+     "isi": "DIROBEK|[DARI DALAM!]",
+     "t": 1.4,
+     "y": 450,
+     "ukuran": 130,
+     "efek": "pop",
+     "sorot": "#ff6a5a",
+     "getar": 2.2
     }
    ],
    "vo": "Tim pencari menemukan tenda itu robek. Anehnya, sobekannya dibuat dari dalam.",
@@ -1032,6 +1088,11 @@
     {
      "jenis": "salju",
      "n": 60
+    },
+    {
+     "jenis": "bayangan_lewat",
+     "t": 3,
+     "y": 1500
     }
    ],
    "teks": [
@@ -1098,6 +1159,14 @@
      "opsi": {
       "padam": 2
      }
+    },
+    {
+     "aset": "kelelawar",
+     "x": 540,
+     "y": 500,
+     "opsi": {
+      "n": 5
+     }
     }
    ],
    "efek": [
@@ -1111,10 +1180,11 @@
    ],
    "teks": [
     {
-     "jenis": "judul",
-     "isi": "PAKAIAN TIPIS",
+     "jenis": "kinetik",
+     "isi": "PAKAIAN [TIPIS]",
      "t": 1.5,
-     "y": 480
+     "y": 480,
+     "efek": "naik"
     }
    ],
    "vo": "Beberapa jasad ditemukan hanya memakai pakaian tipis, di dekat bekas api unggun."
@@ -1179,6 +1249,10 @@
       1400,
       1700
      ]
+    },
+    {
+     "jenis": "vhs",
+     "tanggal": "05 MEI 1959"
     }
    ],
    "teks": [
@@ -1222,17 +1296,23 @@
      "s": 1.6
     },
     {
-     "aset": "lampu_meja",
-     "x": 300,
-     "y": 1330,
+     "aset": "lampu_gantung",
+     "x": 540,
+     "y": 640,
      "s": 1
     },
     {
      "aset": "radiasi",
      "x": 560,
-     "y": 900,
-     "s": 0.9,
+     "y": 950,
+     "s": 0.8,
      "muncul": 0.3
+    },
+    {
+     "aset": "perekam",
+     "x": 760,
+     "y": 1320,
+     "s": 0.6
     }
    ],
    "hit": 0.3,
@@ -1248,11 +1328,12 @@
    ],
    "teks": [
     {
-     "jenis": "judul",
-     "isi": "JEJAK RADIASI",
-     "t": 0.8,
-     "y": 400,
-     "warna": "#d8ff5a"
+     "jenis": "kinetik",
+     "isi": "JEJAK [RADIASI]",
+     "t": 0.6,
+     "y": 380,
+     "efek": "acak",
+     "sorot": "#d8ff5a"
     }
    ],
    "vo": "Pakaian beberapa korban bahkan mengandung jejak radiasi.",
@@ -1280,37 +1361,55 @@
      }
     },
     {
-     "aset": "ufo",
-     "x": 0,
-     "y": 0,
-     "s": 0.7,
-     "gerak": [
-      [
-       4,
-       -200,
-       380
-      ],
-      [
-       8,
-       1300,
-       300
-      ]
-     ]
+     "aset": "foto_polaroid",
+     "x": 250,
+     "y": 760,
+     "s": 0.8,
+     "muncul": 2,
+     "opsi": {
+      "isi": "ufo",
+      "tulis": "UFO?",
+      "miring": -8
+     }
     },
     {
-     "aset": "hantu",
-     "x": 860,
-     "y": 1700,
+     "aset": "foto_polaroid",
+     "x": 830,
+     "y": 760,
      "s": 0.8,
-     "muncul": 3
+     "muncul": 3,
+     "opsi": {
+      "isi": "sosok",
+      "tulis": "???",
+      "miring": 7
+     }
+    },
+    {
+     "aset": "piramida_mata",
+     "x": 540,
+     "y": 760,
+     "s": 0.5,
+     "muncul": 4.5
+    },
+    {
+     "aset": "dokumen_rahasia",
+     "x": 540,
+     "y": 1500,
+     "s": 0.8,
+     "muncul": 6,
+     "opsi": {
+      "coret": 6.3,
+      "stempel": 8.5,
+      "cap": "RAHASIA"
+     }
     }
    ],
    "tokoh": [
     {
      "id": "p1",
-     "x": 260,
-     "y": 1780,
-     "s": 1.1,
+     "x": 160,
+     "y": 1800,
+     "s": 1,
      "aksi": [
       [
        0,
@@ -1322,14 +1421,13 @@
        0,
        "bingung"
       ]
-     ],
-     "hadap": 1
+     ]
     },
     {
      "id": "p4",
-     "x": 540,
+     "x": 920,
      "y": 1800,
-     "s": 1.1,
+     "s": 1,
      "aksi": [
       [
        0,
@@ -1341,29 +1439,45 @@
        0,
        "bingung"
       ]
-     ]
+     ],
+     "hadap": -1
     }
    ],
    "efek": [
     {
      "jenis": "debu"
-    }
-   ],
-   "hit": 8.6,
-   "teks": [
-    {
-     "jenis": "kicker",
-     "isi": "TEORI-TEORI",
-     "t": 0.4
     },
     {
-     "jenis": "stempel",
-     "isi": "RAHASIA",
-     "t": 8.5,
-     "y": 700
+     "jenis": "cctv",
+     "kamera": "ARSIP 07"
     }
    ],
-   "vo": "Teori pun bermunculan: uji senjata rahasia, serangan, makhluk misterius, sampai UFO. Pihak Soviet hanya menyebut penyebabnya \"kekuatan alam yang tak tertahankan\"."
+   "hit": 8.5,
+   "teks": [
+    {
+     "jenis": "kinetik",
+     "isi": "TEORI-TEORI",
+     "t": 0.3,
+     "y": 250,
+     "ukuran": 60,
+     "efek": "acak",
+     "warna": "#ffb23a"
+    }
+   ],
+   "vo": "Teori pun bermunculan: uji senjata rahasia, serangan, makhluk misterius, sampai UFO. Pihak Soviet hanya menyebut penyebabnya \"kekuatan alam yang tak tertahankan\".",
+   "gsap": [
+    {
+     "el": "objek:1,objek:2",
+     "t": 2,
+     "dur": 0.6,
+     "dari": {
+      "rotation": -25,
+      "y": -300
+     },
+     "ease": "back.out(1.7)",
+     "stagger": 1
+    }
+   ]
   },
   {
    "latar": {
@@ -1532,15 +1646,21 @@
    ],
    "teks": [
     {
-     "jenis": "kicker",
+     "jenis": "kinetik",
      "isi": "2020",
-     "t": 0.3
+     "t": 0.3,
+     "y": 250,
+     "ukuran": 70,
+     "efek": "acak",
+     "warna": "#ffb23a"
     },
     {
-     "jenis": "judul",
-     "isi": "LONGSORAN|SALJU",
+     "jenis": "kinetik",
+     "isi": "LONGSORAN|[SALJU]",
      "t": 0.8,
-     "y": 450
+     "y": 470,
+     "efek": "jatuh",
+     "mode": "huruf"
     }
    ],
    "vo": "Tahun 2020, penyelidikan ulang Rusia menyimpulkan penyebabnya longsoran salju kecil yang membuat mereka panik dan kabur dari tenda.",
@@ -1596,6 +1716,13 @@
       ]
      ],
      "muncul": 1
+    },
+    {
+     "aset": "sosok",
+     "x": 900,
+     "y": 1560,
+     "s": 0.45,
+     "muncul": 6
     }
    ],
    "efek": [
@@ -1616,12 +1743,13 @@
    ],
    "teks": [
     {
-     "jenis": "judul",
+     "jenis": "kinetik",
      "isi": "MENURUTMU?",
      "t": 2,
      "y": 420,
-     "warna": "#ffd27a",
-     "ukuran": 130
+     "ukuran": 140,
+     "efek": "pop",
+     "warna": "#ffd27a"
     },
     {
      "jenis": "label",
@@ -1630,7 +1758,20 @@
      "y": 640
     }
    ],
-   "vo": "Tapi sebagian orang masih belum percaya. Menurutmu, apa yang sebenarnya terjadi malam itu? Tulis di kolom komentar."
+   "vo": "Tapi sebagian orang masih belum percaya. Menurutmu, apa yang sebenarnya terjadi malam itu? Tulis di kolom komentar.",
+   "gsap": [
+    {
+     "el": "teks:1",
+     "t": 5.6,
+     "dur": 1.2,
+     "ke": {
+      "scale": 1.08
+     },
+     "ease": "sine.inOut",
+     "ulang": 5,
+     "yoyo": true
+    }
+   ]
   }
  ]
 }

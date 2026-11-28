@@ -20,6 +20,7 @@ Lokal: `python tools/build.py projects/<slug>` lalu `python tools/render.py proj
 | `latar.js` | latar berlapis: langit (malam/siang/senja/fajar/ruang/polos), jauh (gunung/bukit/kota/hutan/laut), tanah (salju/rumput/pasir/lantai/aspal/air) |
 | `efek.js` | salju, hujan, kabut, bara, kilau, konfeti, daun, gelembung, garis cepat, petir, debu, cahaya, vinyet, kilat, glitch, butir film, tekstur kertas |
 | `horor.js` | **paket horor · misteri · konspirasi**: lihat daftar di bawah |
+| `gerak.js` | integrasi **GSAP** (SplitText, CustomEase/Wiggle, DrawSVG, MotionPath, ScrambleText): kunci `gsap` per adegan + teks `kinetik` |
 | `teks.js` | judul pop/geser, kicker, label, stempel, ketik, penghitung angka, balon kata |
 | `adegan.js` | perakit adegan dari JSON |
 
@@ -64,6 +65,17 @@ Lihat semuanya bergerak: `projects/katalog/` dan `projects/katalog-horor/` (buil
 - **tokoh.tipe**: dewasa, anak, lansia, chibi, besar · **rambut**: pendek, jabrik, panjang, kuncir, keriting, poni, botak, hijab · **topi**: kupluk, topi, ushanka, helm, caping, peci, koboi · **baju**: kaos, jaket, kemeja, gamis, rok, jas · **aksesori**: ransel, syal, kacamata, kacamata_hitam, kumis, jenggot, senter, lentera · **mata**: besar, titik
 - **aksi**: diam, jalan, lari, lambai, lambai2, tunjuk, kaget, takut, bicara, angguk, geleng, lompat, sorak, pikir, sedih, marah, senter, angkat, duduk, tidur
 - **ekspresi**: netral, senang, tertawa, kaget, takut, sedih, marah, bingung, licik, jijik
+
+### GSAP di storyboard
+```json
+"teks": [{"jenis":"kinetik","isi":"CELAH|[DYATLOV]","t":1,"y":520,"efek":"jatuh","mode":"huruf"}],
+"gsap": [{"el":"objek:1,objek:2","t":2,"dur":0.6,"dari":{"rotation":-25,"y":-300},"ease":"back.out(1.7)","stagger":1}]
+```
+- `kinetik.efek`: naik, pop, jatuh, kabur, acak (scramble), ketik · `mode`: kata/huruf · `[kata]` = warna sorot · `getar`: detik mulai bergetar
+- `gsap.el`: `teks:i`, `objek:i`, `tokoh:i`, `dunia`, `layar` (boleh beberapa, pisah koma) · `dari`/`ke` = properti GSAP · `ease` GSAP apa pun, atau `getar(n)`
+
+## Skill di `.claude/skills/`
+`gsap-*` (GreenSock, MIT) dan `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `motion-doctrine`, `captions-overlay` (HeyGen HyperFrames, Apache-2.0) — otomatis terbaca saat Claude bekerja di repo ini.
 
 ## Menambah aset
 Tambahkan fungsi di `lib/properti.js`: `ASET.nama=A_((g,o)=>{ ...gambar SVG di g... return{upd(t){...}} })`. Aturan: tanpa `Math.random`/`Date.now`/CSS animation; semua gerak dihitung dari `t`.
